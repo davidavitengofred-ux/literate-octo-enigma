@@ -1,0 +1,29 @@
+# Dependencias
+node_modules/
+.pnpm-store/
+
+# Artefactos de build
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Entornos y secretos locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Sistema y editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/settings.json
+
+# Logs y temporales
+*.log
+*.tmp
+tmp/
