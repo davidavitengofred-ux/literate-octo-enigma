@@ -8,8 +8,8 @@ El proyecto se divide en 7 fases (FASE_00 a FASE_06). No se avanza a la siguient
 
 | Fase | Archivo | Objetivo | Puerta de control | Estado |
 |------|---------|----------|-------------------|--------|
-| FASE_00 | `FASES/FASE_00_DEFINICION.md` | Qué queremos conseguir, por qué, para quién y qué significa terminar. | Aprobación del objetivo | En curso |
-| FASE_01 | `FASES/FASE_01_INVESTIGACION.md` | Recopilar información, estudiar alternativas, costes, limitaciones y riesgos. | Aprobación de viabilidad | Pendiente |
+| FASE_00 | `FASES/FASE_00_DEFINICION.md` | Qué queremos conseguir, por qué, para quién y qué significa terminar. | Aprobación del objetivo | Completado |
+| FASE_01 | `FASES/FASE_01_INVESTIGACION.md` | Recopilar información, estudiar alternativas, costes, limitaciones y riesgos. | Aprobación de viabilidad | En curso |
 | FASE_02 | `FASES/FASE_02_DISENO.md` | Definir arquitectura, herramientas, procedimientos y presupuesto. | Aprobación del diseño | Pendiente |
 | FASE_03 | `FASES/FASE_03_DESARROLLO.md` | Ejecutar el trabajo en pequeñas tareas, documentando cada avance. | Revisión de entregables | Pendiente |
 | FASE_04 | `FASES/FASE_04_PRUEBAS.md` | Comprobar resultados, detectar errores, investigar causas y corregir. | No avanzar con fallos críticos | Pendiente |
