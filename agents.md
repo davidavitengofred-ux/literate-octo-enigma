@@ -2,123 +2,101 @@
 
 ## Carpeta de trabajo por defecto
 
-La carpeta de trabajo por defecto de todas las sesiones con OpenCode es:
-
 **`C:\Users\David\.opencode\opencodeworkplace`**
 
 Todas las operaciones de lectura, escritura y exploración de archivos se realizan dentro de esta carpeta a menos que se indique explícitamente otra ruta.
 
-## Verificaciones al iniciar cada sesión
+---
 
-Al iniciar cualquier sesión de OpenCode se debe verificar lo siguiente:
+## Filosofía de trabajo: 5 reglas fundamentales
 
-### 1. Git activo y funcionando con OpenCode
+1. **Un proyecto tiene un único objetivo principal y un resultado final verificable.**
+2. **El proyecto se divide en fases. No se avanza a la siguiente sin cerrar y validar la anterior.**
+3. **Todas las IA consultan una misma documentación de referencia (los archivos .md de este repositorio).**
+4. **Los errores, las pruebas, las decisiones y los cambios quedan registrados.**
+5. **Tú conservas el control.** La IA investiga, propone, desarrolla y comprueba, pero no cambia unilateralmente el objetivo. La IA es una colaboradora técnica, no la directora del proyecto.
 
-Ejecuta en la terminal de OpenCode:
+---
 
-```bash
-git --version
-git status
-git config user.name
-git config user.email
-```
+## Estructura de documentación del proyecto
 
-- `git --version` debe devolver una versión instalada.
-- `git status` no debe devolver error.
-- `user.name` y `user.email` deben estar configurados.
+| Archivo | Función |
+|---------|---------|
+| `00_DOCUMENTO_MAESTRO.md` | Identidad, objetivo, alcance y criterios de éxito. Qué estamos construyendo. |
+| `01_ESTADO_ACTUAL.md` | Dónde nos hemos quedado, qué está terminado y qué falta. Refleja la realidad, no el plan. |
+| `02_PLAN_DE_FASES.md` | Etapas, dependencias, entregables y aprobaciones. |
+| `03_REGISTRO_DECISIONES.md` | Qué se decidió, por qué y quién lo aprobó. |
+| `04_REGISTRO_INCIDENCIAS.md` | Errores, problemas, causas, soluciones y pruebas. |
+| `05_REGISTRO_PRUEBAS.md` | Qué se ha comprobado y cuáles han sido los resultados. |
+| `FASES/FASE_XX_*.md` | Detalle de cada fase del ciclo de vida. |
 
-Si falta algo, configúralo:
+---
 
-```bash
-git config --global user.name "Tu Nombre"
-git config --global user.email "tu@email.com"
-```
+## Ciclo de vida por fases (stage gates)
 
-### 2. Cuenta de GitHub anclada con las sesiones de OpenCode en tu PC
+| Fase | Objetivo | Puerta de control |
+|------|----------|-------------------|
+| `FASE_00_DEFINICION` | Qué queremos conseguir, por qué, para quién y qué significa terminar. | Aprobación del objetivo |
+| `FASE_01_INVESTIGACION` | Recopilar información, estudiar alternativas, costes, limitaciones y riesgos. | Aprobación de viabilidad |
+| `FASE_02_DISENO` | Definir arquitectura, herramientas, procedimientos y presupuesto. | Aprobación del diseño |
+| `FASE_03_DESARROLLO` | Ejecutar el trabajo en pequeñas tareas, documentando cada avance. | Revisión de entregables |
+| `FASE_04_PRUEBAS` | Comprobar resultados, detectar errores, investigar causas y corregir. | No avanzar con fallos críticos |
+| `FASE_05_VALIDACION` | Verificar que se cumplen los requisitos originales y que el resultado funciona. | Aceptación humana |
+| `FASE_06_CIERRE` | Documentación final, copias de seguridad, instrucciones de uso y mantenimiento. | Proyecto terminado |
 
-Verifica la autenticación de GitHub:
+Si aparece un problema en cualquier fase, no se reinicia el proyecto: se abre una incidencia (`04_REGISTRO_INCIDENCIAS.md`), se analiza, se propone solución, se prueba y se documenta. Si la solución obliga a modificar el diseño, se vuelve a la fase correspondiente y se solicita aprobación.
 
-```bash
-gh auth status
-```
+---
 
-O, si usas SSH:
+## Protocolo de trabajo obligatorio para cada tarea
 
-```bash
-ssh -T git@github.com
-```
+1. **Consultar**: Leer el documento maestro, estado actual, fase y decisiones anteriores.
+2. **Proponer**: Explicar qué se va a hacer, por qué y qué archivos se modificarán.
+3. **Autorizar**: Esperar tu aprobación cuando haya decisiones relevantes o cambios de alcance.
+4. **Ejecutar**: Realizar exclusivamente las tareas autorizadas.
+5. **Verificar**: Comprobar el resultado con pruebas, fuentes o evidencias.
+6. **Documentar**: Actualizar estado, incidencias, decisiones y resultados.
+7. **Entregar**: Explicar qué se ha conseguido, qué falta y qué autorización se necesita para continuar.
 
-También verifica que el remoto del repositorio apunte a GitHub:
+---
 
-```bash
-git remote -v
-```
+## Estados de información
 
-Si no está autenticado, inicia sesión:
+| Estado | Significado |
+|--------|-------------|
+| `Confirmado` | Existe evidencia suficiente. |
+| `Hipótesis` | Parece posible, pero falta comprobar. |
+| `Propuesta` | Solución que todavía no has aprobado. |
+| `Aprobado` | Decisión aceptada expresamente por ti. |
 
-```bash
-gh auth login
-```
-
-### 3. Extensión de browser de OpenCode para Google Chrome activa
-
-Verifica que la extensión de OpenCode esté instalada y activa en Google Chrome:
-
-- Abre Chrome y ve a `chrome://extensions/`.
-- Busca la extensión de OpenCode y asegúrate de que esté **activada** (toggle azul).
-- Si no la tienes, instálala desde la Chrome Web Store o desde el sitio oficial de OpenCode.
-
-Esta extensión permite a OpenCode usar el navegador Google Chrome en cada sesión.
+Regla: una sugerencia de la IA nunca se convierte en decisión hasta que tú la apruebes expresamente.
 
 ---
 
 ## Ponytail - Lazy senior dev mode
 
-Ponytail está instalado y activo en este proyecto. Es un modo que hace que el agente escriba el mínimo código necesario para resolver cada tarea.
-
-### Cómo activarlo / cambiar nivel
-
-Desde la terminal de OpenCode ejecuta:
-
-```bash
-opencode plugin add @dietrichgebert/ponytail
-```
-
-O añade a tu `opencode.json`:
-
-```json
-{ "plugins": ["@dietrichgebert/ponytail"] }
-```
-
-### Comandos disponibles
+Ponytail está instalado y activo en este proyecto. Nivel por defecto: `full`.
 
 | Comando | Qué hace |
 |---------|----------|
-| `/ponytail [lite\|full\|ultra\|off]` | Activa/ajusta la intensidad o lo apaga (default: `full`) |
+| `/ponytail [lite\|full\|ultra\|off]` | Activa/ajusta la intensidad o lo apaga |
 | `/ponytail-review` | Revisa el diff actual (bugs, seguridad, tests, carga) |
 | `/ponytail-audit` | Audita todo el repositorio |
 | `/ponytail-debt` | Gestiona atajos diferidos (`shortcut:`) |
 | `/ponytail-gain` | Muestra el scoreboard de impacto |
 | `/ponytail-help` | Referencia rápida |
 
-### Reglas de Ponytail
+---
 
-- Escribe el mínimo código que resuelva el problema.
-- Reusa código existente, librería estándar o dependencias ya instaladas antes de crear algo nuevo.
-- Nunca añadas una dependencia por unas pocas líneas.
-- Los cambios no triviales (rama, bucle, parser, dinero, seguridad) llevan un pequeño test o assert.
-- Nunca cortes: validación en límites de confianza, manejo de errores, seguridad, accesibilidad ni lo que el usuario pidió.
-- Termina cada respuesta indicando qué saltaste o no revisaste, y cualquier riesgo.
+## Verificaciones al iniciar cada sesión
 
-### Niveles
+1. **Git**: `git status` y `git remote -v` deben funcionar sin errores.
+2. **GitHub**: `gh auth status` o `ssh -T git@github.com` deben estar autenticados.
+3. **Browser Chrome**: La extensión de OpenCode debe estar activa en Google Chrome (`chrome://extensions/`).
 
-| Nivel | Comportamiento |
-|-------|----------------|
-| `lite` | Construye lo pedido; nombra la opción más pequeña en una línea y deja que el usuario elija. |
-| `full` | Reglas estándar de Ponytail. Valor por defecto. |
-| `ultra` | Además, cuestiona la petición antes de construir. |
-| `off` | Desactivado. |
+---
 
 ## Notas
 
 - Para cambiar la carpeta de trabajo, se debe solicitar explícitamente un cambio de directorio de sesión.
+- Los archivos `.md` son la memoria documental del proyecto. No dependemos de que una IA recuerde conversaciones previas.
