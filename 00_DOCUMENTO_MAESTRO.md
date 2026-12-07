@@ -26,7 +26,7 @@ Establecer un entorno de desarrollo estructurado con OpenCode donde:
 ## Fuera de alcance (por ahora)
 
 - Desarrollo de software de producción específico.
-- Integración de FreeLLMAPI u otros proxies de LLM (pendiente de decisión).
+- Integración de FreeLLMAPI u otros proxies de LLM (descartado).
 - Despliegue en servidores externos.
 
 ## Resultado final verificable

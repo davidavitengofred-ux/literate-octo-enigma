@@ -28,7 +28,7 @@ FASE_01_INVESTIGACION — En curso (próxima).
 
 - `FASE_01_INVESTIGACION.md` a `FASE_06_CIERRE.md` (pendientes de crear).
 - Carpeta `RESPALDOS/` y `FUENTES_Y_DOCUMENTACION/` (pendientes de crear).
-- Archivos adaptadores para otras IA (CLAUDE.md, INSTRUCCIONES_CHATGPT.md, INSTRUCCIONES_GEMINI.md, etc.) — opcional, según necesidad.
+- Archivos adaptadores para otras IA (CLAUDE.md, etc.) — descartado por el usuario.
 
 ## Última actualización
 

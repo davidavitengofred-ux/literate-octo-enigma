@@ -14,5 +14,11 @@
 
 | # | Decisión pendiente | Fecha | Motivo | Estado |
 |---|-------------------|-------|--------|--------|
-| P1 | Integración de FreeLLMAPI con OpenCode | 2026-12-07 | Usuario pospuso ("lo dejamos por ahora") | Pendiente |
-| P2 | Creación de archivos adaptadores para otras IA (CLAUDE.md, etc.) | 2026-12-07 | No solicitado aún | Pendiente |
+| — | — | — | — | — |
+
+## Decisiones descartadas
+
+| # | Decisión descartada | Fecha | Motivo | Estado |
+|---|-------------------|-------|--------|--------|
+| P1 | Integración de FreeLLMAPI con OpenCode | 2026-12-08 | Usuario descartó ("olvidemonos de FreeLLMAPI y adaptadores de IA") | Descartado |
+| P2 | Creación de archivos adaptadores para otras IA (CLAUDE.md, etc.) | 2026-12-08 | Usuario descartó ("olvidemonos de FreeLLMAPI y adaptadores de IA") | Descartado |

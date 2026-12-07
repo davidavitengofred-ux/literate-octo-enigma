@@ -24,9 +24,9 @@ En curso.
 
 | # | Qué investigar | Alternativas | Coste | Limitaciones | Riesgos | Recomendación | Estado |
 |---|----------------|--------------|-------|--------------|---------|---------------|--------|
-| P1 | Integración de FreeLLMAPI con OpenCode | FreeLLMAPI, proxy propio, ninguna (deferir) | — | — | — | — | Pendiente (decisión P1 en 03_REGISTRO_DECISIONES.md) |
-| P2 | Archivos adaptadores para otras IA | CLAUDE.md, INSTRUCCIONES_CHATGPT.md, INSTRUCCIONES_GEMINI.md | Bajo | Solo afectan a otras IA | Bajo | Crear solo si se solicita | Pendiente |
+| — | — | — | — | — | — | — | — |
 
 ## Notas
 
-Ninguna decisión de esta fase se ejecuta hasta que el usuario apruebe la viabilidad.
+- FreeLLMAPI y adaptadores para otras IA descartados por el usuario (2026-12-08).
+- Ninguna decisión de esta fase se ejecuta hasta que el usuario apruebe la viabilidad.
