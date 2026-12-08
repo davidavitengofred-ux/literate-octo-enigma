@@ -41,3 +41,14 @@ Establecer un entorno de desarrollo estructurado con OpenCode donde:
 - Al iniciar cualquier sesión, se pueden ejecutar las verificaciones de Git/GitHub/Chrome sin errores.
 - Cualquier tarea nueva sigue el protocolo: Consultar → Proponer → Autorizar → Ejecutar → Verificar → Documentar → Entregar.
 - Las decisiones y cambios quedan registrados en los archivos correspondientes.
+
+## Arquitectura del sistema (4 capas)
+
+El sistema se organiza en cuatro capas:
+
+1. **Cerebro Coordinador** — Función (no IA concreta) que interpreta objetivos, organiza fases, asigna tareas, controla avances y solicita aprobaciones. Puede ser ChatGPT, Claude, OpenCode u otra IA.
+2. **Equipo de especialistas** — Investigador, Desarrollador, Auditor, Documentalista. Una misma IA puede desempeñar varios roles.
+3. **Memoria central** — Archivos `.md` del repositorio: documentos maestros, registros de decisiones, incidencias y pruebas.
+4. **Control humano** — Tú apruebas objetivos, decisiones importantes, cambios y resultados finales.
+
+El protocolo completo está en: `PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md`

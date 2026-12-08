@@ -96,6 +96,17 @@ Ponytail está instalado y activo en este proyecto. Nivel por defecto: `full`.
 
 ---
 
+## Arquitectura del sistema (4 capas)
+
+1. **Cerebro Coordinador** — Función (no IA concreta): interpreta objetivos, organiza fases, asigna tareas, controla avances y solicita aprobaciones. Puede ser ChatGPT, Claude, OpenCode u otra IA.
+2. **Equipo de especialistas** — Investigador, Desarrollador, Auditor, Documentalista. Una misma IA puede desempeñar varios roles.
+3. **Memoria central** — Archivos `.md` del repositorio (00 a 05, FASES/, HISTORIAL_SESIONES.md).
+4. **Control humano** — El usuario aprueba objetivos, decisiones importantes, cambios y resultados finales.
+
+El protocolo completo está en: `PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md`
+
+---
+
 ## Notas
 
 - Para cambiar la carpeta de trabajo, se debe solicitar explícitamente un cambio de directorio de sesión.

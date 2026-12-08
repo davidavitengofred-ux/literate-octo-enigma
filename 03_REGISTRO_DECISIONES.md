@@ -9,6 +9,9 @@
 | 3 | Integración de Ponytail (modo lazy senior dev, nivel full) | 2026-12-07 | Reducir código innecesario y costes | Usuario | Aprobado |
 | 4 | Repositorio GitHub: `davidavitengofred-ux/literate-octo-enigma` | 2026-12-07 | Repositorio existente del usuario | Usuario | Aprobado |
 | 5 | Documentación en archivos .md del repositorio (no depender de memoria de IA) | 2026-12-07 | Evitar que la IA olvide conversaciones previas | Usuario | Aprobado |
+| 6 | Arquitectura de 4 capas: Cerebro Coordinador, Equipo de especialistas, Memoria central, Control humano | 2026-12-09 | Diseño propuesto por el usuario para sistema híbrido, progresivo y multiplataforma | Usuario | Aprobado |
+| 7 | El cerebro coordinador no es una IA concreta, sino una función que puede desempeñar cualquier IA | 2026-12-09 | Evitar dependencia de un único proveedor de IA | Usuario | Aprobado |
+| 8 | Creación de `PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md` con 10 apartados | 2026-12-09 | Formalizar el sistema de trabajo maestro | Usuario | Aprobado |
 
 ## Decisiones pendientes
 
