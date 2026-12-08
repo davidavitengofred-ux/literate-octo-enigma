@@ -4,110 +4,106 @@
 
 **`C:\Users\David\.opencode\opencodeworkplace`**
 
-Todas las operaciones de lectura, escritura y exploración de archivos se realizan dentro de esta carpeta a menos que se indique explícitamente otra ruta.
+Todas las operaciones se realizan dentro de esta carpeta a menos que se indique otra ruta.
 
 ---
 
-## Filosofía de trabajo: 5 reglas fundamentales
+## Protocolo maestro
 
-1. **Un proyecto tiene un único objetivo principal y un resultado final verificable.**
-2. **El proyecto se divide en fases. No se avanza a la siguiente sin cerrar y validar la anterior.**
-3. **Todas las IA consultan una misma documentación de referencia (los archivos .md de este repositorio).**
-4. **Los errores, las pruebas, las decisiones y los cambios quedan registrados.**
-5. **Tú conservas el control.** La IA investiga, propone, desarrolla y comprueba, pero no cambia unilateralmente el objetivo. La IA es una colaboradora técnica, no la directora del proyecto.
+El protocolo completo está en: **`PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md`**
+
+Incluye: identidad, objetivos, metodología (7 fases), autonomía (3 niveles), verificación, incidencias, memoria (3 tipos), arquitectura (4 capas), herramientas de apoyo, cierre de sesión, construcción progresiva (5 versiones), qué NO hacer, entregas y aprobaciones.
 
 ---
 
-## Estructura de documentación del proyecto
+## Arquitectura de 4 capas
 
-| Archivo | Función |
-|---------|---------|
-| `00_DOCUMENTO_MAESTRO.md` | Identidad, objetivo, alcance y criterios de éxito. Qué estamos construyendo. |
-| `01_ESTADO_ACTUAL.md` | Dónde nos hemos quedado, qué está terminado y qué falta. Refleja la realidad, no el plan. |
-| `02_PLAN_DE_FASES.md` | Etapas, dependencias, entregables y aprobaciones. |
-| `03_REGISTRO_DECISIONES.md` | Qué se decidió, por qué y quién lo aprobó. |
-| `04_REGISTRO_INCIDENCIAS.md` | Errores, problemas, causas, soluciones y pruebas. |
-| `05_REGISTRO_PRUEBAS.md` | Qué se ha comprobado y cuáles han sido los resultados. |
-| `FASES/FASE_XX_*.md` | Detalle de cada fase del ciclo de vida. |
+1. **Cerebro Coordinador** — Función (no IA concreta): interpreta objetivos, organiza fases, asigna tareas, controla avances y solicita aprobaciones. Puede ser ChatGPT, Claude, OpenCode u otra.
+2. **Equipo de especialistas** — Investigador, Desarrollador, Auditor, Documentalista. Una misma IA puede desempeñar varios roles.
+3. **Memoria central** — Archivos `.md` del repositorio.
+4. **Control humano** — El usuario aprueba objetivos, decisiones, cambios y resultados finales.
 
 ---
 
-## Ciclo de vida por fases (stage gates)
+## Memoria (3 tipos)
 
-| Fase | Objetivo | Puerta de control |
-|------|----------|-------------------|
-| `FASE_00_DEFINICION` | Qué queremos conseguir, por qué, para quién y qué significa terminar. | Aprobación del objetivo |
-| `FASE_01_INVESTIGACION` | Recopilar información, estudiar alternativas, costes, limitaciones y riesgos. | Aprobación de viabilidad |
-| `FASE_02_DISENO` | Definir arquitectura, herramientas, procedimientos y presupuesto. | Aprobación del diseño |
-| `FASE_03_DESARROLLO` | Ejecutar el trabajo en pequeñas tareas, documentando cada avance. | Revisión de entregables |
-| `FASE_04_PRUEBAS` | Comprobar resultados, detectar errores, investigar causas y corregir. | No avanzar con fallos críticos |
-| `FASE_05_VALIDACION` | Verificar que se cumplen los requisitos originales y que el resultado funciona. | Aceptación humana |
-| `FASE_06_CIERRE` | Documentación final, copias de seguridad, instrucciones de uso y mantenimiento. | Proyecto terminado |
-
-Si aparece un problema en cualquier fase, no se reinicia el proyecto: se abre una incidencia (`04_REGISTRO_INCIDENCIAS.md`), se analiza, se propone solución, se prueba y se documenta. Si la solución obliga a modificar el diseño, se vuelve a la fase correspondiente y se solicita aprobación.
+| Tipo | Contenido | Duración |
+|------|-----------|----------|
+| **Permanente** | Normas, preferencias, metodología. | Todos los proyectos. |
+| **Proyecto** | Objetivos, decisiones, estado, documentación. | Mientras exista el proyecto. |
+| **Sesión** | Qué hacemos ahora y qué queda. | Hasta la siguiente sesión. |
 
 ---
 
-## Protocolo de trabajo obligatorio para cada tarea
+## Niveles de autonomía
 
-1. **Consultar**: Leer el documento maestro, estado actual, fase y decisiones anteriores.
-2. **Proponer**: Explicar qué se va a hacer, por qué y qué archivos se modificarán.
-3. **Autorizar**: Esperar tu aprobación cuando haya decisiones relevantes o cambios de alcance.
-4. **Ejecutar**: Realizar exclusivamente las tareas autorizadas.
-5. **Verificar**: Comprobar el resultado con pruebas, fuentes o evidencias.
-6. **Documentar**: Actualizar estado, incidencias, decisiones y resultados.
-7. **Entregar**: Explicar qué se ha conseguido, qué falta y qué autorización se necesita para continuar.
+- **Verde:** Investigar, leer, organizar, preparar borradores, detectar inconsistencias, proponer soluciones, preparar informes y pruebas no destructivas.
+- **Ámbar:** Modificar archivos maestros, cambiar decisiones aprobadas, alterar presupuesto, cambiar diseño/arquitectura, instalar herramientas, cambiar de fase.
+- **Rojo:** Contratar servicios/compras, enviar comunicaciones externas, publicar proyectos, eliminar documentación/respaldos, compartir información privada, ejecutar acciones irreversibles.
+
+**Excepción:** la IA puede preparar una modificación para que el usuario la revise, pero no debe dar por aprobada una modificación solo porque ella la escribió.
 
 ---
 
-## Estados de información
+## Protocolo de trabajo por tarea
 
-| Estado | Significado |
-|--------|-------------|
-| `Confirmado` | Existe evidencia suficiente. |
-| `Hipótesis` | Parece posible, pero falta comprobar. |
-| `Propuesta` | Solución que todavía no has aprobado. |
-| `Aprobado` | Decisión aceptada expresamente por ti. |
-
-Regla: una sugerencia de la IA nunca se convierte en decisión hasta que tú la apruebes expresamente.
+1. **Consultar** — Leer documento maestro, estado, fase y decisiones.
+2. **Proponer** — Explicar qué se hará, por qué y qué archivos se modificarán.
+3. **Autorizar** — Esperar aprobación cuando haya decisiones relevantes.
+4. **Ejecutar** — Solo lo autorizado.
+5. **Verificar** — Comprobar con pruebas/evidencias.
+6. **Documentar** — Actualizar registros correspondientes.
+7. **Entregar** — Explicar qué se logró, qué falta, qué autorización se necesita.
 
 ---
 
-## Ponytail - Lazy senior dev mode
+## Cierre de sesión
 
-Ponytail está instalado y activo en este proyecto. Nivel por defecto: `full`.
+Al terminar de trabajar, generar informe de continuidad con 6 preguntas:
+
+1. ¿En qué fase estamos?
+2. ¿Qué hemos conseguido hoy?
+3. ¿Qué hemos comprobado realmente?
+4. ¿Qué problemas siguen abiertos?
+5. ¿Qué decisiones necesitan aprobación?
+6. ¿Cuál es la siguiente tarea concreta?
+
+La siguiente sesión debe comenzar exactamente ahí.
+
+---
+
+## Regla de trabajo
+
+Una tarea principal activa cada vez, máximo dos secundarias. Ideas nuevas en lista de aparcamiento.
+
+---
+
+## Ponytail (lazy senior dev)
+
+Nivel por defecto: `full`
 
 | Comando | Qué hace |
 |---------|----------|
-| `/ponytail [lite\|full\|ultra\|off]` | Activa/ajusta la intensidad o lo apaga |
-| `/ponytail-review` | Revisa el diff actual (bugs, seguridad, tests, carga) |
-| `/ponytail-audit` | Audita todo el repositorio |
-| `/ponytail-debt` | Gestiona atajos diferidos (`shortcut:`) |
-| `/ponytail-gain` | Muestra el scoreboard de impacto |
+| `/ponytail [lite\|full\|ultra\|off]` | Activa/ajusta intensidad |
+| `/ponytail-review` | Revisa diff actual |
+| `/ponytail-audit` | Audita repositorio |
+| `/ponytail-debt` | Gestiona atajos diferidos |
+| `/ponytail-gain` | Scoreboard de impacto |
 | `/ponytail-help` | Referencia rápida |
 
 ---
 
-## Verificaciones al iniciar cada sesión
+## Verificaciones al iniciar sesión
 
-1. **Git**: `git status` y `git remote -v` deben funcionar sin errores.
-2. **GitHub**: `gh auth status` o `ssh -T git@github.com` deben estar autenticados.
-3. **Browser Chrome**: La extensión de OpenCode debe estar activa en Google Chrome (`chrome://extensions/`).
-
----
-
-## Arquitectura del sistema (4 capas)
-
-1. **Cerebro Coordinador** — Función (no IA concreta): interpreta objetivos, organiza fases, asigna tareas, controla avances y solicita aprobaciones. Puede ser ChatGPT, Claude, OpenCode u otra IA.
-2. **Equipo de especialistas** — Investigador, Desarrollador, Auditor, Documentalista. Una misma IA puede desempeñar varios roles.
-3. **Memoria central** — Archivos `.md` del repositorio (00 a 05, FASES/, HISTORIAL_SESIONES.md).
-4. **Control humano** — El usuario aprueba objetivos, decisiones importantes, cambios y resultados finales.
-
-El protocolo completo está en: `PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md`
+1. **Git:** `git status` y `git remote -v` sin errores.
+2. **Rama:** Debe ser `main`.
+3. **Chrome:** Extensión de OpenCode activa (`chrome://extensions/`).
+4. **Leer primero:** `01_ESTADO_ACTUAL.md` y `PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md`.
 
 ---
 
 ## Notas
 
-- Para cambiar la carpeta de trabajo, se debe solicitar explícitamente un cambio de directorio de sesión.
-- Los archivos `.md` son la memoria documental del proyecto. No dependemos de que una IA recuerde conversaciones previas.
+- Los archivos `.md` son la memoria del proyecto. No dependemos de memoria de IA.
+- Herramientas de apoyo: NotebookLM (documental), opencode browse (navegador).
+- Si una herramienta deja de aportar valor, se elimina sin alterar la arquitectura.

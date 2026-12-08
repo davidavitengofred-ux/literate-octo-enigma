@@ -1,4 +1,4 @@
-# 04_REGISTRO_INCIDENCIAS.md
+# 04_REGISTRO_INCIDENCIAS
 
 ## Incidencias registradas
 
@@ -8,9 +8,7 @@
 
 ## Cómo registrar una incidencia
 
-Cuando surja un error, problema o fallo durante cualquier fase:
-
-1. Añadir una fila a esta tabla con: número, fecha, descripción, causa, solución propuesta, pruebas realizadas y estado.
+1. Añadir fila: número, fecha, descripción, causa, solución, pruebas, estado.
 2. Si la solución obliga a modificar el diseño, volver a la fase correspondiente y solicitar aprobación.
 3. Documentar el resultado en `05_REGISTRO_PRUEBAS.md`.
 

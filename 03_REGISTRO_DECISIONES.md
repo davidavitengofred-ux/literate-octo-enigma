@@ -1,27 +1,32 @@
-# 03_REGISTRO_DECISIONES.md
+# 03_REGISTRO_DECISIONES
 
 ## Decisiones tomadas
 
 | # | Decisión | Fecha | Motivación | Aprobado por | Estado |
 |---|----------|-------|------------|--------------|--------|
-| 1 | Carpeta de trabajo por defecto: `C:\Users\David\.opencode\opencodeworkplace` | 2026-12-07 | Solicitud explícita del usuario | Usuario | Aprobado |
-| 2 | Metodología de trabajo: 5 reglas + fases con stage gates + protocolo de 7 pasos | 2026-12-07 | Solicitud explícita del usuario | Usuario | Aprobado |
-| 3 | Integración de Ponytail (modo lazy senior dev, nivel full) | 2026-12-07 | Reducir código innecesario y costes | Usuario | Aprobado |
-| 4 | Repositorio GitHub: `davidavitengofred-ux/literate-octo-enigma` | 2026-12-07 | Repositorio existente del usuario | Usuario | Aprobado |
-| 5 | Documentación en archivos .md del repositorio (no depender de memoria de IA) | 2026-12-07 | Evitar que la IA olvide conversaciones previas | Usuario | Aprobado |
-| 6 | Arquitectura de 4 capas: Cerebro Coordinador, Equipo de especialistas, Memoria central, Control humano | 2026-12-09 | Diseño propuesto por el usuario para sistema híbrido, progresivo y multiplataforma | Usuario | Aprobado |
-| 7 | El cerebro coordinador no es una IA concreta, sino una función que puede desempeñar cualquier IA | 2026-12-09 | Evitar dependencia de un único proveedor de IA | Usuario | Aprobado |
-| 8 | Creación de `PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md` con 10 apartados | 2026-12-09 | Formalizar el sistema de trabajo maestro | Usuario | Aprobado |
+| 1 | Carpeta de trabajo: `C:\Users\David\.opencode\opencodeworkplace` | 2026-12-07 | Solicitud explícita | Usuario | Aprobado |
+| 2 | Metodología: 5 reglas + 7 fases + protocolo de 7 pasos | 2026-12-07 | Solicitud explícita | Usuario | Aprobado |
+| 3 | Ponytail (lazy senior dev, nivel `full`) | 2026-12-07 | Reducir código innecesario | Usuario | Aprobado |
+| 4 | Repositorio GitHub: `davidavitengofred-ux/literate-octo-enigma` | 2026-12-07 | Repositorio existente | Usuario | Aprobado |
+| 5 | Documentación en `.md` (no depender de memoria de IA) | 2026-12-07 | Evitar olvidos | Usuario | Aprobado |
+| 6 | Arquitectura de 4 capas | 2026-12-09 | Sistema híbrido, progresivo, multiplataforma | Usuario | Aprobado |
+| 7 | Cerebro coordinador = función, no IA concreta | 2026-12-09 | Evitar dependencia de proveedor | Usuario | Aprobado |
+| 8 | Protocolo maestro con 14 apartados | 2026-12-09 | Formalizar sistema de trabajo | Usuario | Aprobado |
+| 9 | NotebookLM como apoyo documental | 2026-12-09 | Consultar manuales, contrastar fuentes | Usuario | Aprobado |
+| 10 | Memoria de 3 tipos (permanente, proyecto, sesión) | 2026-12-09 | Separar normas, estado y trabajo actual | Usuario | Aprobado |
+| 11 | Niveles de autonomía (verde/ámbar/rojo) | 2026-12-09 | Control humano en decisiones críticas | Usuario | Aprobado |
+| 12 | Mecanismo de cierre de sesión (informe de 6 preguntas) | 2026-12-09 | Evitar abandono de proyectos | Usuario | Aprobado |
+| 13 | Sistema de 5 versiones de construcción progresiva | 2026-12-09 | Evitar infraestructura complicada al inicio | Usuario | Aprobado |
+| 14 | Qué NO hacer: no instalar plugins innecesarios, no crear agentes sin función, no usar automatizaciones que no entendemos, no depender de memoria de pago, no dejar que IA cambie el rumbo | 2026-12-09 | Evitar errores habituales | Usuario | Aprobado |
+| 15 | Regla: 1 tarea principal + máximo 2 secundarias, ideas nuevas en lista de aparcamiento | 2026-12-09 | Evitar dispersión | Usuario | Aprobado |
+| 16 | Rama principal renombrada de `master` a `main` | 2026-12-08 | Estándar actual de GitHub | Usuario | Aprobado |
 
 ## Decisiones pendientes
 
 | # | Decisión pendiente | Fecha | Motivo | Estado |
 |---|-------------------|-------|--------|--------|
-| — | — | — | — | — |
-
-## Decisiones descartadas
-
-| # | Decisión descartada | Fecha | Motivo | Estado |
-|---|-------------------|-------|--------|--------|
-| P1 | Integración de FreeLLMAPI con OpenCode | 2026-12-08 | Usuario descartó ("olvidemonos de FreeLLMAPI y adaptadores de IA") | Descartado |
-| P2 | Creación de archivos adaptadores para otras IA (CLAUDE.md, etc.) | 2026-12-08 | Usuario descartó ("olvidemonos de FreeLLMAPI y adaptadores de IA") | Descartado |
+| P1 | Integración de FreeLLMAPI con OpenCode | 2026-12-07 | Usuario pospuso | Pendiente |
+| P2 | Definición del proyecto de web de servicios (5 preguntas) | 2026-12-09 | Falta respuesta del usuario | Pendiente |
+| P3 | Configuración DNS de `ebrozar.es` en DonDominio | 2026-12-09 | Pendiente de definir proyecto web | Pendiente |
+| P4 | Creación de archivos adaptadores (CLAUDE.md, INSTRUCCIONES_CHATGPT.md, etc.) | 2026-12-09 | No solicitado aún | Pendiente |
+| P5 | Creación de FASE_01_INVESTIGACION.md | 2026-12-09 | Pendiente de aprobación de FASE_00 | Pendiente |

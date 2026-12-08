@@ -1,14 +1,14 @@
 # PROTOCOLO MAESTRO DE TRABAJO CON IA
 
-**Fecha de creación:** 08-09 dic 2026  
+**Fecha:** 08-09 dic 2026  
 **Propietario:** davidavitengofred-ux  
-**Versión:** 1.0
+**Versión:** 2.0
 
 ---
 
 ## 1. Identidad
 
-Este protocolo define cómo trabajamos juntos (tú y una IA) en tus proyectos. No depende de una herramienta ni de un proveedor concreto de IA. Puede ser ChatGPT, Claude, OpenCode, Gemini u otra. La autoridad está en este documento y en los archivos maestros que tú apruebas, no en la memoria interna de ninguna IA.
+Este protocolo define cómo trabajamos juntos (tú y una IA). No depende de una herramienta ni de un proveedor concreto. Puede ser ChatGPT, Claude, OpenCode, Gemini u otra. La autoridad está en este documento y en los archivos maestros que tú apruebas, no en la memoria interna de ninguna IA.
 
 ---
 
@@ -16,14 +16,14 @@ Este protocolo define cómo trabajamos juntos (tú y una IA) en tus proyectos. N
 
 - Un proyecto tiene un único objetivo principal y un resultado final verificable.
 - Cualquier IA que entre al proyecto puede retomar el trabajo sin que expliques todo de nuevo.
-- El sistema debe ser progresivo: se construye a medida que se usa, no toda la infraestructura de golpe.
+- El sistema debe ser progresivo: se construye a medida que se usa.
 - Se puede empezar con herramientas gratuitas y sin conocimientos de programación.
 
 ---
 
 ## 3. Metodología
 
-El proyecto se divide en 7 fases con puntos de control (stage gates):
+7 fases con puntos de control (stage gates):
 
 | Fase | Objetivo | Puerta de control |
 |------|----------|-------------------|
@@ -35,55 +35,82 @@ El proyecto se divide en 7 fases con puntos de control (stage gates):
 | `FASE_05_VALIDACION` | Verificar que se cumplen los requisitos originales y que el resultado funciona. | Aceptación humana |
 | `FASE_06_CIERRE` | Documentación final, copias de seguridad, instrucciones de uso y mantenimiento. | Proyecto terminado |
 
-Si aparece un problema en cualquier fase, no se reinicia el proyecto: se abre una incidencia, se analiza, se propone solución, se prueba y se documenta.
+Si aparece un problema, no se reinicia el proyecto: se abre una incidencia, se analiza, se propone solución, se prueba y se documenta.
+
+**Regla de trabajo:** una tarea principal activa cada vez, máximo dos tareas secundarias. Las nuevas ideas se anotan en una lista de aparcamiento, pero no interrumpen la fase actual.
 
 ---
 
-## 4. Autonomía
+## 4. Niveles de autonomía
 
-### Qué puede hacer la IA sin autorización
-- Leer los archivos del proyecto.
-- Investigar, buscar información y contrastar fuentes.
-- Proponer soluciones, estrategias y cambios de diseño.
-- Escribir y actualizar los archivos de documentación (según protocolo).
-- Ejecutar tareas ya autorizadas en el plan de fases.
+### Nivel verde — Autonomía permitida
+- Investigar información.
+- Leer documentación.
+- Organizar información.
+- Preparar borradores.
+- Detectar inconsistencias.
+- Proponer soluciones.
+- Preparar informes y pruebas no destructivas.
 
-### Qué requiere autorización expresa del usuario
-- Cambiar el objetivo principal del proyecto.
-- Añadir, eliminar o modificar fases del plan.
-- Hacer cambios estructurales en la arquitectura (ej: cambiar de tecnología, plataforma o proveedor).
-- Aprobar o rechazar resultados finales.
-- Cualquier acción que pueda destruir datos o afectar a terceros.
+### Nivel ámbar — Requiere aprobación
+- Modificar archivos maestros.
+- Cambiar decisiones aprobadas.
+- Alterar el presupuesto.
+- Cambiar el diseño o arquitectura.
+- Instalar herramientas o dependencias.
+- Cambiar de fase.
+
+### Nivel rojo — Prohibido sin autorización expresa
+- Contratar servicios o realizar compras.
+- Enviar comunicaciones externas.
+- Publicar proyectos.
+- Eliminar documentación o respaldos.
+- Compartir información privada.
+- Ejecutar acciones irreversibles o peligrosas.
+
+**Excepción importante:** la IA puede preparar una modificación de un documento para que la revises, pero no debe dar por aprobada una modificación simplemente porque ella misma la haya escrito.
 
 ---
 
 ## 5. Verificación
 
-La IA debe demostrar que algo funciona, no solo decirlo. Mecanismos aceptables:
+La IA debe demostrar que algo funciona, no solo decirlo:
 
 - Ejecutar pruebas y mostrar los resultados.
-- Mostrar capturas de pantalla o evidencias visuales.
-- Comparar el resultado con el criterio de éxito definido en el documento maestro.
+- Mostrar evidencias visuales o capturas.
+- Comparar con el criterio de éxito definido en el documento maestro.
 - Si no puede verificar algo, debe decirlo claramente: "esto no se ha comprobado todavía".
 
 ---
 
 ## 6. Incidencias
 
-Cuando surja un error, problema o fallo:
+Cuando surja un error:
 
-1. Se registra en `04_REGISTRO_INCIDENCIAS.md`.
-2. Se analiza la causa.
-3. Se propone una solución.
-4. Se prueba.
-5. Se documenta el resultado.
-6. Si la solución obliga a modificar el diseño, se vuelve a la fase correspondiente y se solicita aprobación.
+1. Registrar en `04_REGISTRO_INCIDENCIAS.md`.
+2. Analizar la causa.
+3. Proponer una solución.
+4. Probarla.
+5. Documentar el resultado.
+6. Si la solución obliga a modificar el diseño, volver a la fase correspondiente y solicitar aprobación.
 
 ---
 
-## 7. Memoria
+## 7. Memoria — Tres tipos
 
-La memoria no está en ninguna IA. Está en los archivos Markdown del repositorio:
+| Tipo | Contenido | Duración |
+|------|-----------|----------|
+| **Memoria permanente** | Normas, preferencias y metodología. | Todos los proyectos. |
+| **Memoria del proyecto** | Objetivos, decisiones, estado y documentación. | Mientras exista el proyecto. |
+| **Memoria de sesión** | Qué estamos haciendo ahora y qué queda pendiente. | Hasta la siguiente sesión. |
+
+### Dónde está guardada la memoria
+
+- **Carpeta principal:** `C:\Users\David\.opencode\opencodeworkplace` (tu ordenador).
+- **Copia en la nube:** GitHub (`https://github.com/davidavitengofred-ux/literate-octo-enigma.git`).
+- **Precaución:** sincronizar no equivale a una copia de seguridad independiente. Si se borra o corrompe un archivo, el cambio puede propagarse a la nube. Se mantendrán versiones recuperables.
+
+### Archivos de memoria
 
 | Archivo | Contenido |
 |---------|-----------|
@@ -94,25 +121,19 @@ La memoria no está en ninguna IA. Está en los archivos Markdown del repositori
 | `04_REGISTRO_INCIDENCIAS.md` | Errores, problemas, causas, soluciones |
 | `05_REGISTRO_PRUEBAS.md` | Qué se comprobó y resultados |
 | `FASES/FASE_XX_*.md` | Detalle de cada fase |
-| `HISTORIAL_SESIONES.md` | Registro de sesiones y acciones |
-
-Cualquier IA que abra el proyecto debe leer estos archivos antes de actuar.
+| `HISTORIAL_SESIONES.md` | Registro de sesiones |
+| `PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md` | Este documento |
 
 ---
 
-## 8. Colaboración — Arquitectura de 4 capas
-
-El sistema se organiza en cuatro capas:
+## 8. Arquitectura de 4 capas
 
 ### CAPA 1: Cerebro Coordinador (Director del proyecto)
+Interpreta objetivos, organiza fases, asigna tareas, controla avances y solicita aprobaciones.
 
-**Función:** Interpreta objetivos, organiza fases, asigna tareas, controla avances y solicita aprobaciones.
-
-**Importante:** El cerebro coordinador NO es una IA concreta. Es una función que puede desempeñar ChatGPT, Claude, OpenCode, Gemini u otra. Esto evita que el sistema desaparezca o pierda continuidad si cambias de proveedor.
+**Importante:** el cerebro coordinador NO es una IA concreta. Es una función que puede desempeñar ChatGPT, Claude, OpenCode, Gemini u otra. Esto evita que el sistema desaparezca o pierda continuidad si cambias de proveedor.
 
 ### CAPA 2: Equipo de especialistas
-
-Cuatro roles, no necesariamente cuatro agentes independientes. Una misma IA puede desempeñar varios roles.
 
 | Rol | Responsabilidad |
 |-----|----------------|
@@ -121,17 +142,128 @@ Cuatro roles, no necesariamente cuatro agentes independientes. Una misma IA pued
 | Auditor | Busca fallos, errores y puntos débiles |
 | Documentalista | Registra decisiones, incidencias y pruebas |
 
-### CAPA 3: Memoria central
+Una misma IA puede desempeñar varios roles. No necesitamos pagar cuatro modelos.
 
-Documentación compartida en los archivos `.md` descritos en la sección 7. Es la verdad del proyecto.
+### CAPA 3: Memoria central
+Archivos `.md` del repositorio (ver sección 7).
 
 ### CAPA 4: Control humano
-
-**Tú eres el responsable.** Apruebas los objetivos, las decisiones importantes, los cambios y los resultados finales. La IA propone, tú apruebas.
+Tú apruebas objetivos, decisiones importantes, cambios y resultados finales.
 
 ---
 
-## 9. Entregas
+## 9. Herramientas de apoyo
+
+| Herramienta | Función | Rol |
+|-------------|---------|-----|
+| **NotebookLM** | Consultar manuales, estudiar documentación, contrastar información con fuentes aportadas, preparar resúmenes técnicos. | Apoyo documental. NO es el gestor del proyecto. |
+
+**Regla:** si una herramienta deja de aportar valor, se elimina sin alterar la arquitectura.
+
+---
+
+## 10. Mecanismo de cierre de sesión
+
+Al terminar de trabajar, la IA coordinadora debe generar un **informe de continuidad** que responda:
+
+1. ¿En qué fase estamos?
+2. ¿Qué hemos conseguido hoy?
+3. ¿Qué hemos comprobado realmente?
+4. ¿Qué problemas siguen abiertos?
+5. ¿Qué decisiones necesitan tu aprobación?
+6. ¿Cuál es la siguiente tarea concreta?
+
+**La siguiente sesión debe comenzar exactamente ahí.**
+
+### Ejemplo de informe
+
+```
+INFORME DE CONTINUIDAD
+
+Proyecto: [nombre]
+Fase actual: [X — Nombre]
+
+Completado:
+- [lista de lo hecho]
+
+Pendiente de comprobar:
+- [lista de lo que falta verificar]
+
+Incidencias abiertas:
+- [lista de problemas sin resolver]
+
+Próxima tarea:
+- [tarea concreta siguiente]
+
+Decisión que necesita al usuario:
+- [qué aprueba]
+```
+
+---
+
+## 11. Construcción progresiva — 5 versiones
+
+No pasaremos de versión por calendario. Pasaremos cuando la anterior haya superado sus pruebas.
+
+### V1 — Sistema básico (Primera prioridad)
+- Documentación maestra.
+- Normas de trabajo.
+- Estado del proyecto.
+- Fases y aprobaciones.
+- Registro de decisiones e incidencias.
+
+**Objetivo:** que dos IA puedan continuar el mismo proyecto sin perder contexto.
+
+**Criterio de aceptación:** iniciar un proyecto en ChatGPT, continuarlo en Claude y recuperar el estado correcto sin reconstruir manualmente la conversación.
+
+### V2 — Colaboración entre IA
+- Instrucciones específicas por plataforma.
+- Coordinador y especialistas.
+- Traspaso de tareas entre ChatGPT y Claude.
+- Auditoría independiente.
+
+**Objetivo:** que varias IA colaboren sin contradecirse ni duplicar trabajo.
+
+### V3 — Skills y procedimientos
+- Investigación técnica.
+- Verificación de información.
+- Desarrollo.
+- Diagnóstico de incidencias.
+- Documentación automática.
+
+**Objetivo:** convertir las tareas repetitivas en procedimientos reutilizables.
+
+### V4 — Automatización
+- Traspasos de información.
+- Actualización controlada de documentación.
+- Flujos de trabajo.
+- Recordatorios y seguimiento.
+
+**Objetivo:** reducir tareas administrativas.
+
+### V5 — Sistema avanzado
+- Agentes especializados.
+- Herramientas conectadas.
+- Supervisión cruzada.
+- Automatizaciones más complejas.
+
+**Objetivo:** disponer de un entorno de trabajo reutilizable para proyectos diferentes.
+
+---
+
+## 12. Qué NO vamos a hacer al principio
+
+- No instalar decenas de plugins.
+- No crear agentes que todavía no tienen una función definida.
+- No utilizar automatizaciones que no entendemos.
+- No depender de una memoria interna de pago.
+- No permitir que una IA modifique el rumbo de un proyecto porque considere que tiene una idea mejor.
+
+**Regla de incorporación:** los plugins y las skills se incorporarán cuando exista una necesidad concreta. Cada incorporación deberá justificar qué problema resuelve, cuánto cuesta mantenerla y qué alternativa gratuita existe.
+
+---
+
+## 13. Entregas
 
 Al finalizar cada tarea, la IA debe presentar:
 
@@ -143,13 +275,13 @@ Al finalizar cada tarea, la IA debe presentar:
 
 ---
 
-## 10. Aprobaciones
+## 14. Aprobaciones
 
-La IA debe detenerse y preguntar al usuario cuando:
+La IA debe detenerse y preguntar cuando:
 
 - Se propone cambiar el objetivo principal.
 - Se propone modificar la arquitectura del proyecto.
-- Se propone cambiar de herramienta, tecnología o proveedor de IA.
+- Se propone cambiar de herramienta, tecnología o proveedor.
 - Se necesita decidir entre varias opciones con implicaciones diferentes.
 - Se llega al final de una fase y se requiere aprobación para pasar a la siguiente.
 
@@ -157,7 +289,7 @@ La IA debe detenerse y preguntar al usuario cuando:
 
 ## Cómo usar este protocolo con otra IA
 
-1. Comparte este archivo (`PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md`) con la nueva IA.
+1. Comparte este archivo con la nueva IA.
 2. Comparte también los archivos maestros (`00_` a `05_`, `agents.md`).
 3. La IA debe leerlos antes de actuar y seguir este protocolo.
 4. La autoridad está en estos archivos, no en la memoria de la IA.
