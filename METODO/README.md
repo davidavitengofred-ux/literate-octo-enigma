@@ -75,5 +75,6 @@ Después:
 | 1.5 | 2026-12-08 | Se añade la sincronización de los tres entornos (ventana domingo–jueves o a petición), con registro propio y fuentes externas (LM Studio, Gemini, DeepSeek, GPT, Perplexity). |
 | 1.6 | 2026-12-08 | Se añaden el tablero único de tareas, el protocolo de incidencias, las skills en dos niveles y la política de herramientas. |
 | 1.7 | 2026-12-08 | Se añade la seguridad documental y se fija el equipo como centro documental ligero (sin modelos locales al principio). LM Studio queda aparcado. |
+| 1.8 | 2026-12-08 | Se añade la comprobación de arranque del remoto de GitHub y de los plugins y skills acordados. |
 
 Cualquier cambio en el método se propone como una decisión más y necesita la aprobación de David.

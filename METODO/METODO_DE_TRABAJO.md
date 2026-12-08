@@ -1,6 +1,6 @@
 # Método de trabajo por fases
 
-> **Versión:** 1.7 · **Fecha:** 2026-12-08 · **Titular:** David
+> **Versión:** 1.8 · **Fecha:** 2026-12-08 · **Titular:** David
 > **Ámbito:** todos los proyectos de `C:\Users\David\.dsh\dshworkplace`, con cualquier IA.
 > Este documento es la referencia única. Si otro documento o una herramienta dice algo distinto,
 > manda este.
@@ -312,6 +312,8 @@ gratuita.
 - **Sincronizar no es una copia de seguridad:** si un archivo se borra o se corrompe, la nube
   propaga el daño. Por eso se mantienen versiones recuperables (git + ZIP), no solo la carpeta
   sincronizada.
+- **GitHub** es la copia externa del repositorio: al iniciar sesión se comprueba el remoto, la rama y
+  si hay commits sin subir. El `push` requiere autorización de David y nunca se fuerza.
 
 ---
 

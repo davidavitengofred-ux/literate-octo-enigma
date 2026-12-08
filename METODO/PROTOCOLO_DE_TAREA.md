@@ -8,7 +8,9 @@
 
 Comprobaciones rápidas, antes de proponer nada:
 
-- [ ] `git status` limpio o cambios pendientes identificados; rama `main`.
+- [ ] `git status -sb` limpio o cambios identificados; rama `main`; `git remote -v` con remoto y sin
+      divergencia. Si no hay remoto o hay commits sin subir, se dice.
+- [ ] Plugins y skills: están solo los acordados (ni faltan ni sobran); si no, se avisa.
 - [ ] Leídos `00_DOCUMENTO_MAESTRO.md` y `01_ESTADO_ACTUAL.md` del proyecto.
 - [ ] Fase y gate pendiente confirmados.
 - [ ] Decisiones e incidencias abiertas revisadas.

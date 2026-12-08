@@ -33,6 +33,14 @@ El recordatorio está programado para el **jueves por la mañana** (cierre de la
 no hay conexión, se entrega en la siguiente sesión que se abra: el viernes, el domingo siguiente o
 cuando David empiece a trabajar. La revisión sigue siendo válida para la ventana en la que se hace.
 
+### 2.1 Repositorio en GitHub
+
+- El repositorio de DSH tiene su copia externa en GitHub.
+- Al inicio de cada sesión se comprueba `git remote -v`, `git branch -vv` y `git status -sb`: hay
+  remoto, la rama es `main` y no hay divergencia sin explicar.
+- Si falta el remoto o hay commits sin subir, se dice en la primera línea de la sesión.
+- El `push` lo autoriza David; nunca se fuerza ni se reescribe historia.
+
 ## 3. Qué se sincroniza
 
 | Memoria | Qué se compara | Dónde |

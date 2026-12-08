@@ -97,6 +97,8 @@ Reglas prácticas:
   ([protocolo](METODO/PROTOCOLO_DE_TAREA.md)); la siguiente empieza exactamente ahí.
 - Permisos: **verde** (actuar), **ámbar** (consultar antes), **rojo** (prohibido sin autorización
   expresa); detalle en el [método §11](METODO/METODO_DE_TRABAJO.md).
+- Al empezar la sesión comprueba `git remote -v` y `git status -sb`, y que los plugins y skills son
+  los acordados; si falta el remoto o hay commits sin subir, dilo.
 - Sincroniza los tres entornos (DSH, OpenCode y Pi) al menos una vez por ventana **domingo–jueves**, o
   cuando David lo pida; protocolo en [`METODO/SINCRONIZACION_ENTORNOS.md`](METODO/SINCRONIZACION_ENTORNOS.md).
 - Al cerrar una tarea, actualiza estado y registros, y propón un commit en español.

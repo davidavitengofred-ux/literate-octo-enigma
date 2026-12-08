@@ -39,3 +39,4 @@
 | WEB-0004 | WEB_SERVICIOS | Revisar viabilidad de hosting gratuito | BACKLOG | Investigador | Tabla de opciones con coste 0 | Nota de fase 1 | 2026-12-08 |
 | WEB-0005 | WEB_SERVICIOS | Estudiar tienda online (futuro) | BACKLOG | Coordinador | Decisión tras cerrar la V1 | — | 2026-12-08 |
 | WEB-0006 | WEB_SERVICIOS | Plantilla replicable para webs de negocios locales | BACKLOG | Coordinador | Proyecto aparte tras validar la V1 | — | 2026-12-08 |
+| SIS-0001 | SISTEMA | Definir la lista de plugins y skills acordados | BACKLOG | Coordinador | Lista aprobada y comprobada al inicio | — | 2026-12-08 |
