@@ -30,7 +30,20 @@ FASE_00_DEFINICION — Completada (pendiente de aprobación del usuario para pas
 - Creación de archivos adaptadores por herramienta (CLAUDE.md, INSTRUCCIONES_CHATGPT.md, etc.)
 - Completar V1 y pasar a V2
 
+## Sincronización multi-entorno
+
+- **Protocolo:** `SINCRONIZACION_MULTI_ENTORNO.md` creado.
+- **Referencia:** `REFERENCIA_SISTEMAS_OTROS_ENTORNOS.md` creado (hallazgos de Pi y DSH).
+- **Frecuencia:** cada 5 días (domingo a jueves) o bajo demanda.
+- **Roles:** pendiente de decisión del usuario.
+- **Modo de trabajo:** pendiente de decisión (serie, paralelo o híbrido).
+
+## Hallazgos de otros entornos
+
+- **Pi (`\.pi\piwork`):** Tiene un brief completo del proyecto web de servicios en Morata de Jalón. 16 skills de frontend instaladas. Sistema de memoria por sesiones `.txt`.
+- **DSH (`\.dsh\dshworkplace`):** Método más maduro (15 secciones). Plantillas reutilizables. Script `NUEVO_PROYECTO.ps1`. Checklist de gate detallada.
+
 ## Última actualización
 
 Fecha: 09 dic 2026  
-Estado: V1 completada (protocolo maestro, arquitectura 4 capas, 5 versiones, autonomía, memoria 3 tipos). Pendiente definir proyecto web de servicios.
+Estado: V1 completada + sincronización multi-entorno definida. Pendiente: definir roles, modo de trabajo y proyecto web de servicios.

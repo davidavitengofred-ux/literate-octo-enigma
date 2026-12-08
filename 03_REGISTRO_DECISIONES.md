@@ -20,6 +20,11 @@
 | 14 | Qué NO hacer: no instalar plugins innecesarios, no crear agentes sin función, no usar automatizaciones que no entendemos, no depender de memoria de pago, no dejar que IA cambie el rumbo | 2026-12-09 | Evitar errores habituales | Usuario | Aprobado |
 | 15 | Regla: 1 tarea principal + máximo 2 secundarias, ideas nuevas en lista de aparcamiento | 2026-12-09 | Evitar dispersión | Usuario | Aprobado |
 | 16 | Rama principal renombrada de `master` a `main` | 2026-12-08 | Estándar actual de GitHub | Usuario | Aprobado |
+| 17 | Sincronización multi-entorno cada 5 días (domingo a jueves) o bajo demanda | 2026-12-09 | Coordinar OpenCode, Pi y DSH | Usuario | Aprobado |
+| 18 | Tres entornos trabajan juntos con roles por definir | 2026-12-09 | Sistema híbrido multi-herramienta | Usuario | Aprobado |
+| 19 | Herramientas de apoyo: Gemini, DeepSeek, GPT, LLM Studio, Perplexity | 2026-12-09 | Consulta, contraste, crecimiento de conocimiento | Usuario | Aprobado |
+| 20 | Revisar `.pi\piwork` y `.dsh\dshworkplace` sin modificarlos | 2026-12-09 | Nutrirse de procesos existentes | Usuario | Aprobado |
+| 21 | Crear `SINCRONIZACION_MULTI_ENTORNO.md` y `REFERENCIA_SISTEMAS_OTROS_ENTORNOS.md` | 2026-12-09 | Documentar protocolo de sincronización y hallazgos | Usuario | Aprobado |
 
 ## Decisiones pendientes
 

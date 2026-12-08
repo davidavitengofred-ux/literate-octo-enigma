@@ -102,8 +102,19 @@ Nivel por defecto: `full`
 
 ---
 
+## Sincronización multi-entorno
+
+Tres entornos colaboran: OpenCode (este), Pi (`\.pi\piwork`) y DSH (`\.dsh\dshworkplace`).
+
+- **Frecuencia:** cada 5 días (domingo a jueves) o bajo demanda.
+- **Protocolo:** `SINCRONIZACION_MULTI_ENTORNO.md`
+- **Referencia:** `REFERENCIA_SISTEMAS_OTROS_ENTORNOS.md`
+- **Regla:** no modificar los otros entornos sin necesidad; solo leer y sincronizar.
+
+---
+
 ## Notas
 
 - Los archivos `.md` son la memoria del proyecto. No dependemos de memoria de IA.
-- Herramientas de apoyo: NotebookLM (documental), opencode browse (navegador).
+- Herramientas de apoyo: NotebookLM (documental), opencode browse (navegador), Gemini/DeepSeek/GPT/Perplexity (chats), LLM Studio (local).
 - Si una herramienta deja de aportar valor, se elimina sin alterar la arquitectura.

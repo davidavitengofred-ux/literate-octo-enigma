@@ -93,3 +93,37 @@ Construir un sistema personal de colaboración con IA que sea híbrido, progresi
 - No permitir que una IA modifique el rumbo de un proyecto unilateralmente.
 
 **Regla de incorporación:** plugins y skills solo cuando exista necesidad concreta. Cada incorporación justifica qué problema resuelve, cuánto cuesta y qué alternativa gratuita existe.
+
+---
+
+## Sincronización multi-entorno
+
+Tres entornos de trabajo colaboran:
+
+| Entorno | Carpeta | Herramienta |
+|---------|---------|-------------|
+| **OpenCode** | `C:\Users\David\.opencode\opencodeworkplace` | OpenCode (este) |
+| **Pi** | `C:\Users\David\.pi\piwork` | Pi (pi.dev) |
+| **DSH** | `C:\Users\David\.dsh\dshworkplace` | DeepSeek Harness |
+
+**Frecuencia de sincronización:** cada 5 días (domingo a jueves) o bajo demanda del usuario.
+
+**Herramientas de apoyo:** Gemini, DeepSeek, GPT (chats en navegador), LLM Studio (local), Perplexity.
+
+**Protocolo completo:** `SINCRONIZACION_MULTI_ENTORNO.md`
+
+**Hallazgos de otros entornos:** `REFERENCIA_SISTEMAS_OTROS_ENTORNOS.md`
+
+---
+
+## Proyecto B: Web de servicios (pendiente de definición)
+
+Ya existe un brief completo en `.pi\piwork\pagina web servicios\IDEAS_Y_BRIEF.md`:
+
+- **Negocio:** Reparación de mini máquinas 2 tiempos (motosierras, desbrozadores, motocultores)
+- **Ubicación:** Morata de Jalón (~100 km radio)
+- **Oportunidad:** Dueño de "Motos Juan" (Calatayud) se jubila; cartera de clientes huérfanos
+- **Estado Pi:** Punto 1 completado (`index.html`, `styles.css`, `README.md`)
+- **Pendientes:** Foto comercio, teléfonos/WhatsApp reales, nombre comercial, calendario citas, dominio `ebrozar.es`
+
+**Nota:** Este proyecto se integrará como Proyecto B en `02_PLAN_DE_FASES.md` cuando el usuario lo apruebe.
