@@ -71,6 +71,7 @@ Crear una web sencilla, rápida y directa para un negocio de reparación de máq
 | **Oportunidad** | Cartera de "Motos Juan" huérfana (dueño se jubila) |
 | **NO hace** | Motos, venta online, pagos web, carrito |
 | **Venta presencial** | Consumibles (cadena, hilo, filtro, bujía) solo si traen máquina a reparar |
+| **Nombre comercial** | **Ebrozar** (confirmado) |
 
 ## Presupuesto (del resumen anterior)
 

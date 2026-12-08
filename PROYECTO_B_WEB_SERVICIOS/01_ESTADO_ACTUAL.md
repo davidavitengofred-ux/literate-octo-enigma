@@ -38,9 +38,10 @@
 
 1. **¿Dónde vive el código oficial?** → Aquí (`PROYECTO_B_WEB_SERVICIOS/`) — decidido
 2. **¿Dónde se publica?** → Netlify/Vercel (gratis) — propuesto, pendiente aprobación
-3. **¿Nombre comercial final?** → Pendiente
-4. **¿Teléfono y WhatsApp reales?** → Pendiente
+3. **¿Nombre comercial?** → **Ebrozar** — Aprobado ✅
+4. **¿Teléfono y WhatsApp reales?** → Teléfono pendiente. Botón WhatsApp pendiente (prioridad). Bot WhatsApp futuro.
 5. **¿Configurar DNS de `ebrozar.es`?** → Pendiente
+6. **¿Tiempo semanal?** → Irregular: 1h/día algunas semanas, 4h otros días, algunos días sin conectar. Sin compromiso fijo.
 
 ## Última actualización
 

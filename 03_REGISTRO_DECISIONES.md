@@ -31,6 +31,8 @@
 | 25 | Resumen de D: es de sesión abandonada (proyecto Astro ya no existe); datos útiles extraídos | 2026-12-09 | Presupuesto, legal y checklist del resumen se integran como referencia | Usuario | Aprobado |
 | 26 | Sincronización semanal entre OpenCode, Pi y DSH (antes cada 5 días) | 2026-12-09 | Clarificación del usuario: sincronización semanal | Usuario | Aprobado |
 | 27 | Sistema de charlas: ideas en `.pi\piwork\charlas\` como `.txt` con prefijo "charla" | 2026-12-09 | Flujo de trabajo del usuario para guardar ideas | Usuario | Aprobado |
+| 28 | Nombre comercial del Proyecto B: **Ebrozar** | 2026-12-08 | Confirmado en charla_20261208_2245.txt | Usuario | Aprobado |
+| 29 | Tiempo semanal del Proyecto B: irregular (sin compromiso fijo) | 2026-12-08 | Confirmado en charla_20261208_2245.txt | Usuario | Aprobado |
 
 ## Decisiones pendientes
 
