@@ -16,6 +16,7 @@
 | 10 | 2026-12-09 | Creación de `PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md` | Escritura | Archivo creado con 14 apartados | Confirmado |
 | 11 | 2026-12-09 | Integración de arquitectura 4 capas en archivos maestros | Edición | 4 archivos actualizados | Confirmado |
 | 12 | 2026-12-09 | Commit y push a GitHub | Terminal | `ec6f517` sincronizado | Confirmado |
+| 13 | 2026-12-09 | Investigación 4 repos GitHub (auto-ontology, ponytail, graphify, agentskills) | opencode browse | 4 repos analizados, READMEs leídos, 4 pestañas cerradas | Confirmado |
 
 ## Cómo registrar una prueba
 

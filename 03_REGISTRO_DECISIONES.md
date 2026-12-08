@@ -25,6 +25,7 @@
 | 19 | Herramientas de apoyo: Gemini, DeepSeek, GPT, LLM Studio, Perplexity | 2026-12-09 | Consulta, contraste, crecimiento de conocimiento | Usuario | Aprobado |
 | 20 | Revisar `.pi\piwork` y `.dsh\dshworkplace` sin modificarlos | 2026-12-09 | Nutrirse de procesos existentes | Usuario | Aprobado |
 | 21 | Crear `SINCRONIZACION_MULTI_ENTORNO.md` y `REFERENCIA_SISTEMAS_OTROS_ENTORNOS.md` | 2026-12-09 | Documentar protocolo de sincronización y hallazgos | Usuario | Aprobado |
+| 22 | Investigar 4 repos GitHub: auto-ontology, ponytail, graphify, agentskills | 2026-12-09 | FASE_01_INVESTIGACION del Proyecto A | Usuario | Aprobado |
 
 ## Decisiones pendientes
 
@@ -35,3 +36,5 @@
 | P3 | Configuración DNS de `ebrozar.es` en DonDominio | 2026-12-09 | Pendiente de definir proyecto web | Pendiente |
 | P4 | Creación de archivos adaptadores (CLAUDE.md, INSTRUCCIONES_CHATGPT.md, etc.) | 2026-12-09 | No solicitado aún | Pendiente |
 | P5 | Creación de FASE_01_INVESTIGACION.md | 2026-12-09 | Pendiente de aprobación de FASE_00 | Pendiente |
+| P6 | Instalar `graphify` cuando haya código real en la web | 2026-12-09 | Investigado, pendiente de proyecto web con código | Pendiente |
+| P7 | Instalar `auto-ontology` cuando esté la tienda online funcional | 2026-12-09 | Investigado, pendiente de proyecto tienda online | Pendiente |
