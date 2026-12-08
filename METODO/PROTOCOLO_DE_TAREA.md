@@ -8,6 +8,7 @@
 
 Comprobaciones rápidas, antes de proponer nada:
 
+- [ ] **Git activo:** `git --version` responde y `METODO/VERIFICAR_GIT.ps1` pasa (o se explica el aviso).
 - [ ] `git status -sb` limpio o cambios identificados; rama `main`; `git remote -v` con remoto y sin
       divergencia. Si no hay remoto o hay commits sin subir, se dice.
 - [ ] Plugins y skills: están solo los acordados (ni faltan ni sobran); si no, se avisa.

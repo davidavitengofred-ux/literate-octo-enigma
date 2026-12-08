@@ -37,8 +37,8 @@
 - **Por qué:** DSH resume los cambios de cada turno a partir del árbol de trabajo git. Con el repo aquí, las sesiones de esta carpeta ven exactamente los cambios de la carpeta, sin escanear todo el perfil de usuario.
 - **Antes de esto** la carpeta heredaba un repositorio en `C:\Users\David\.git` (raíz = carpeta personal, sin commits). Ese repo **no se usa** para trabajar aquí: no hagas `git add`/`commit` sobre él y no lo borres sin pedírmelo.
 
-- **Remoto:** `https://github.com/davidavitengofred-ux/dshworkplace.git` (privado). La rama `main`
-  sigue a `origin/main`.
+- **Remoto:** `https://github.com/davidavitengofred-ux/literate-octo-enigma.git`. La rama `main`
+  sigue a `origin/main`. El repositorio unifica los tres entornos (DSH, OpenCode y Pi).
 - **Push automático:** tras cada commit, se sube a `origin main` sin pedir permiso. Nunca `--force`,
   nunca reescribir historia, nunca otras ramas.
 
@@ -103,8 +103,8 @@ Reglas prácticas:
   ([protocolo](METODO/PROTOCOLO_DE_TAREA.md)); la siguiente empieza exactamente ahí.
 - Permisos: **verde** (actuar), **ámbar** (consultar antes), **rojo** (prohibido sin autorización
   expresa); detalle en el [método §11](METODO/METODO_DE_TRABAJO.md).
-- Al empezar la sesión comprueba `git remote -v` y `git status -sb`, y que los plugins y skills son
-  los acordados; si falta el remoto o hay commits sin subir, dilo.
+- Al empezar la sesión ejecuta `METODO/VERIFICAR_GIT.ps1` (git activo, remoto, rama y divergencia) y
+  comprueba que los plugins y skills son los acordados; si algo falla, dilo antes de trabajar.
 - Sincroniza los tres entornos (DSH, OpenCode y Pi) al menos una vez por ventana **domingo–jueves**, o
   cuando David lo pida; protocolo en [`METODO/SINCRONIZACION_ENTORNOS.md`](METODO/SINCRONIZACION_ENTORNOS.md).
 - Lee las **charlas** de `C:\Users\David\.pi\piwork\charlas` una vez por semana. Si David dice «vamos a
