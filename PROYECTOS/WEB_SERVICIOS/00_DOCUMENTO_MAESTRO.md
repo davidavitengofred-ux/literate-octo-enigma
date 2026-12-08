@@ -1,7 +1,7 @@
 # 00 · Documento maestro — WEB_SERVICIOS
 
 > **Proyecto:** Web de servicios de reparación de maquinaria de 2 tiempos (Morata de Jalón)
-> **Creado:** 2026-12-08 · **Titular:** David · **Versión del documento:** 0.1 (borrador)
+> **Creado:** 2026-12-08 · **Titular:** David · **Versión del documento:** 1.0 (aprobado)
 > Este documento define **qué** se construye y **qué significa terminar**. El brief original, copiado
 > de la carpeta de Pi, está en `FUENTES_Y_DOCUMENTACION/IDEAS_Y_BRIEF.md`.
 
@@ -13,8 +13,9 @@
 | Nombre comercial | **Pendiente de definir** |
 | Fecha de inicio | 2026-12-08 |
 | Titular / quien aprueba | David |
-| Estado | Borrador · gate G0 pendiente |
+| Estado | Aprobado (G0) |
 | Dominio previsto | `ebrozar.es` (comprado; DNS pendiente) |
+| Versión aprobada | 1.0 |
 
 ## 2. Problema y por qué
 
@@ -25,12 +26,12 @@ busca en Internet, no encuentra quién haga mantenimiento real y acaba comprando
 La oportunidad es captar a esos clientes con una presencia web sencilla, cercana y creíble, que
 enseñe dónde está el taller y permita contactar en dos toques.
 
-## 3. Objetivo principal `[PROPUESTA]`
+## 3. Objetivo principal `[APROBADO]`
 
 Una página web rápida y sencilla que consiga que un cliente de la zona encuentre el taller de
 reparación de maquinaria de 2 tiempos en Morata de Jalón y contacte por WhatsApp o teléfono.
 
-## 4. Resultado final verificable `[PROPUESTA]`
+## 4. Resultado final verificable `[APROBADO]`
 
 - **Qué es:** sitio de una sola página (HTML + CSS), con servicios, ubicación, foto del local,
   contacto directo y calendario de citas.
@@ -115,7 +116,7 @@ lenta; valoran cercanía y confianza.
 
 | Fecha | Qué se aprobó | Decisión | Notas |
 |---|---|---|---|
-| — | Objetivo del proyecto | G0 pendiente | `03_REGISTRO_DECISIONES.md` |
+| 2026-12-08 | Objetivo y resultado verificable | **G0 aprobado** (D-003) | Aprobado por David |
 
 ## 13. Visión y productización
 

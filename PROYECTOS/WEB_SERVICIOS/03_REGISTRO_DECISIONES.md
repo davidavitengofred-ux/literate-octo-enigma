@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|---|---|---|
 | D-001 | 2026-12-08 | 0 | Adoptar el método por fases y la arquitectura de cuatro capas para este proyecto. | Método informal sin fases | Trazabilidad y control humano | Aprobada | David | `../../METODO/METODO_DE_TRABAJO.md` |
 | D-002 | 2026-12-08 | 0 | Crear el proyecto `WEB_SERVICIOS` y copiar el brief desde la carpeta de Pi (sin mover ni modificar el original). | Seguir solo en Pi | Centralizar en una sola memoria | Aprobada | David («todo») | `FUENTES_Y_DOCUMENTACION/IDEAS_Y_BRIEF.md` |
-| D-003 | 2026-12-08 | 0 | Objetivo propuesto: página rápida y sencilla que lleve al cliente a contactar por WhatsApp o teléfono. | Página más completa con reservas | Empezar por lo que capta clientes | Propuesta | — | `00_DOCUMENTO_MAESTRO.md` §3 |
+| D-003 | 2026-12-08 | 0 | Objetivo propuesto: página rápida y sencilla que lleve al cliente a contactar por WhatsApp o teléfono. | Página más completa con reservas | Empezar por lo que capta clientes | Aprobada | David («aprueba») | `00_DOCUMENTO_MAESTRO.md` §3 |
 
 ## Decisiones pendientes
 

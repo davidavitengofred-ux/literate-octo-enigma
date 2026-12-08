@@ -8,8 +8,8 @@
 
 | Campo | Valor |
 |---|---|
-| Fase actual | Fase 0 · Definición |
-| Gate pendiente | G0 · Aprobación del objetivo |
+| Fase actual | Fase 1 · Investigación y viabilidad (lista para empezar) |
+| Gate pendiente | G1 · Aprobación de viabilidad |
 | Salud del proyecto | En plazo · sin bloqueos críticos |
 | Última actualización | 2026-12-08 |
 
@@ -17,18 +17,18 @@
 
 - Estructura del proyecto creada con las plantillas del método (00–05, AGENTS, FASES, HISTORIAL).
 - Brief original copiado desde `piwork` a `FUENTES_Y_DOCUMENTACION/IDEAS_Y_BRIEF.md` (origen intacto).
-- Documento maestro redactado en versión 0.1 a partir del brief.
+- Documento maestro redactado y **aprobado en G0** (D-003): objetivo y resultado verificable fijados.
 
 ## 2. En curso
 
 | Tarea | Rol | Estado | Qué falta |
 |---|---|---|---|
-| Definición del objetivo (fase 0) | Coordinador | En revisión | Aprobación de David (G0) |
+| Abrir la fase 1 (investigación y viabilidad) | Coordinador | Lista | Empezar T-101 a T-104 |
 
 ## 3. Siguiente (necesita aprobación)
 
-1. Aprobar el objetivo y el resultado verificable → **G0**.
-2. Definir nombre comercial y conseguir la foto real del local.
+1. Investigar hosting gratuito, estado del DNS y términos de búsqueda locales.
+2. Definir nombre comercial y conseguir la foto real del local (fase 2).
 
 ## 4. Bloqueos
 
@@ -63,23 +63,23 @@
 ## 8. Última sesión · informe de continuidad
 
 **1. ¿En qué fase estamos?**
-Fase 0 · Definición, con el objetivo propuesto y pendiente de aprobación (G0).
+Fase 0 cerrada con G0 aprobado; lista para abrir la fase 1 (viabilidad).
 
 **2. ¿Qué se consiguió?**
-Crear el proyecto, copiar el brief y redactar el documento maestro v0.1.
+Crear el proyecto, copiar el brief, redactar el documento maestro y aprobar el objetivo (G0).
 
 **3. ¿Qué se comprobó realmente?**
-Que el brief original existe y se copió sin modificarlo; que la estructura del proyecto responde a
-las plantillas del método.
+Que el brief original existe y se copió sin modificarlo; que la estructura responde a las plantillas;
+que el objetivo y el criterio de terminado están aprobados por David.
 
 **4. ¿Qué problemas siguen abiertos?**
 Nombre comercial, foto, datos de contacto y DNS del dominio.
 
 **5. ¿Qué decisiones necesitan aprobación?**
-Aprobar el objetivo (G0); decidir nombre comercial.
+Ninguna de G0; queda elegir nombre comercial en la fase 2.
 
 **6. ¿Cuál es la siguiente tarea concreta?**
-Aprobación de G0; después, abrir la fase 1 (viabilidad: hosting, dominio y SEO local).
+Abrir la fase 1: hosting gratuito, DNS y términos de búsqueda locales (T-101 a T-104).
 
 ## 9. Aparcamiento
 

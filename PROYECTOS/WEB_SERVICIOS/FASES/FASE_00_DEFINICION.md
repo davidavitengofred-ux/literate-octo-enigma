@@ -3,7 +3,7 @@
 > **Objetivo de la fase:** definir qué queremos conseguir, por qué, para quién y qué significa
 > terminar.
 > **Gate:** G0 · Aprobación del objetivo
-> **Estado:** En curso
+> **Estado:** Aprobada
 
 ## 1. Objetivo
 
@@ -21,7 +21,7 @@ o construir nada.
 |---|---|---|---|---|
 | T-0001 | Redactar el documento maestro a partir del brief | Coordinador | Hecho | v0.1 |
 | T-0002 | Revisar alcance, requisitos y criterios de éxito | Coordinador + David | En revisión | — |
-| T-0003 | Aprobar el objetivo | David | Pendiente | G0 |
+| T-0003 | Aprobar el objetivo | David | Hecho | G0 |
 
 ## 4. Entregables
 
@@ -35,20 +35,20 @@ o construir nada.
 
 ## 6. Criterios de salida (checklist del gate)
 
-- [ ] El objetivo cabe en una frase y es verificable.
-- [ ] El alcance distingue dentro y fuera.
-- [ ] Los criterios de éxito se pueden medir.
-- [ ] David ha dicho «aprobado» y está registrado.
+- [x] El objetivo cabe en una frase y es verificable.
+- [x] El alcance distingue dentro y fuera.
+- [x] Los criterios de éxito se pueden medir.
+- [x] David ha dicho «aprobado» y está registrado.
 
 ## 7. Aprobación
 
 | Campo | Valor |
 |---|---|
 | Gate | G0 |
-| Fecha | — |
-| Decisión | — |
+| Fecha | 2026-12-08 |
+| Decisión | Aprobada (D-003) |
 | Aprobado por | David |
-| Observaciones | Pendiente |
+| Observaciones | Objetivo y resultado verificable aprobados |
 
 ## 8. Incidencias y riesgos de la fase
 

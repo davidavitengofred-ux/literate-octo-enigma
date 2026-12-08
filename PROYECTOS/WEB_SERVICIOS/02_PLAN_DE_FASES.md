@@ -8,7 +8,7 @@
 
 | # | Fase | Objetivo | Entregable | Gate | Estado | Aprobado el |
 |---|---|---|---|---|---|---|
-| 0 | Definición | Objetivo, alcance y criterio de terminado | `00_DOCUMENTO_MAESTRO.md` | G0 | En revisión | — |
+| 0 | Definición | Objetivo, alcance y criterio de terminado | `00_DOCUMENTO_MAESTRO.md` | G0 | Aprobada | 2026-12-08 |
 | 1 | Investigación y viabilidad | Competencia, hosting, dominio y SEO local | Informe de viabilidad | G1 | Pendiente | — |
 | 2 | Diseño y planificación | Nombre, identidad, estructura y contenidos | Diseño + este plan | G2 | Pendiente | — |
 | 3 | Desarrollo | Página HTML/CSS, servicios, contacto, calendario | Sitio en `sitio/` | G3 | Pendiente | — |
@@ -96,4 +96,4 @@
 
 | Gate | Fecha | Decisión | Observaciones |
 |---|---|---|---|
-| G0 | — | Pendiente | — |
+| G0 | 2026-12-08 | Aprobada (D-003) | Objetivo y resultado verificable aprobados |
