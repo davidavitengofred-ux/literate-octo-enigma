@@ -9,8 +9,7 @@
 | Campo | Valor |
 |---|---|
 | Fase actual | Fase 1 · Investigación y viabilidad (lista para empezar) |
-| Gate pendiente | G1 · Aprobación de viabilidad |
-| Salud del proyecto | En plazo · sin bloqueos críticos |
+| Gate pendiente | G1 · Aprobación de viabilidad || Salud del proyecto | En plazo · sin bloqueos críticos |
 | Última actualización | 2026-12-08 |
 
 ## 1. Hecho y verificado
@@ -18,6 +17,8 @@
 - Estructura del proyecto creada con las plantillas del método (00–05, AGENTS, FASES, HISTORIAL).
 - Brief original copiado desde `piwork` a `FUENTES_Y_DOCUMENTACION/IDEAS_Y_BRIEF.md` (origen intacto).
 - Documento maestro redactado y **aprobado en G0** (D-003): objetivo y resultado verificable fijados.
+- Charla del 2026-12-08 22:45 leída: **nombre comercial Ebrozar aprobado** (D-005); teléfono y
+  WhatsApp pendientes.
 
 ## 2. En curso
 
@@ -28,13 +29,13 @@
 ## 3. Siguiente (necesita aprobación)
 
 1. Investigar hosting gratuito, estado del DNS y términos de búsqueda locales.
-2. Definir nombre comercial y conseguir la foto real del local (fase 2).
+2. Definir teléfono real y montar botón de WhatsApp y formulario (Formspree).
+3. Conseguir la foto del local.
 
 ## 4. Bloqueos
 
 | Bloqueo | Desde | Qué se necesita para desbloquear |
 |---|---|---|
-| Nombre comercial | 2026-12-08 | Decisión de David |
 | Foto del local | 2026-12-08 | Archivo de imagen real |
 | Datos de contacto definitivos | 2026-12-08 | Teléfono, WhatsApp y correo reales |
 | DNS de `ebrozar.es` | 2026-12-08 | Configurarlo; el acceso a DonDominio está disponible |
@@ -73,13 +74,13 @@ Que el brief original existe y se copió sin modificarlo; que la estructura resp
 que el objetivo y el criterio de terminado están aprobados por David.
 
 **4. ¿Qué problemas siguen abiertos?**
-Nombre comercial, foto, datos de contacto y DNS del dominio.
+Teléfono y WhatsApp reales, foto del local, formulario y DNS del dominio.
 
 **5. ¿Qué decisiones necesitan aprobación?**
-Ninguna de G0; queda elegir nombre comercial en la fase 2.
+Ninguna: Ebrozar ya está aprobado (D-005).
 
 **6. ¿Cuál es la siguiente tarea concreta?**
-Abrir la fase 1: hosting gratuito, DNS y términos de búsqueda locales (T-101 a T-104).
+Abrir la fase 1 (hosting, DNS, SEO) y, en paralelo, definir teléfono y WhatsApp.
 
 ## 9. Aparcamiento
 

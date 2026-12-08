@@ -10,7 +10,7 @@
 | Campo | Valor |
 |---|---|
 | Nombre del proyecto | `WEB_SERVICIOS` |
-| Nombre comercial | **Pendiente de definir** |
+| Nombre comercial | **Ebrozar** (aprobado) |
 | Fecha de inicio | 2026-12-08 |
 | Titular / quien aprueba | David |
 | Estado | Aprobado (G0) |

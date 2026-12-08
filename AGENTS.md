@@ -108,8 +108,9 @@ Reglas prácticas:
   expresa); detalle en el [método §11](METODO/METODO_DE_TRABAJO.md).
 - Al empezar la sesión ejecuta `METODO/VERIFICAR_GIT.ps1` (git activo, remoto, rama y divergencia) y
   comprueba que los plugins y skills son los acordados; si algo falla, dilo antes de trabajar.
-- Sincroniza los tres entornos (DSH, OpenCode y Pi) al menos una vez por ventana **domingo–jueves**, o
-  cuando David lo pida; protocolo en [`METODO/SINCRONIZACION_ENTORNOS.md`](METODO/SINCRONIZACION_ENTORNOS.md).
+- Si David dice **«sincronízate»**: pull de GitHub, lee lo nuevo de `.opencode\opencodeworkplace` y
+  `.pi\piwork` con [`METODO/SINCRONIZAR_ENTORNOS.ps1`](METODO/SINCRONIZAR_ENTORNOS.ps1), intégralo y
+  registra el resultado ([protocolo](METODO/SINCRONIZACION_ENTORNOS.md)).
 - Lee las **charlas** de `C:\Users\David\.pi\piwork\charlas` una vez por semana. Si David dice «vamos a
   charlar» o «un prompt de una charla», guarda su texto literal como `charla_AAAAMMDD_HHMM.txt`
   ([`METODO/CHARLAS.md`](METODO/CHARLAS.md)).

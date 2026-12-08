@@ -3,6 +3,26 @@
 > Append-only. Una entrada por revisión, de la más reciente a la más antigua.
 > Formato y reglas: [`SINCRONIZACION_ENTORNOS.md`](SINCRONIZACION_ENTORNOS.md).
 
+## 2026-12-08 · Sincronización completa (GitHub + OpenCode + Pi)
+
+**GitHub**
+- `pull --no-rebase`: ya al día (`e240c1b`); árbol limpio; remoto `literate-octo-enigma`.
+
+**Espacios leídos (solo lectura)**
+- OpenCode: 51 archivos con fecha 22:59 (consolidación copiada desde el repo).
+- Pi: 52 archivos con fecha 22:58, más `charla_20261208_2245.txt`.
+
+**Hallazgos**
+- `[DECISIÓN]` La charla 22:45 aprueba el nombre comercial **Ebrozar** y deja pendientes teléfono,
+  botón de WhatsApp, formulario (Formspree), foto, DNS y SEO. Integrado como D-005.
+- `[SIN CAMBIOS]` El resto son copias de la consolidación, sin cambios de fondo.
+
+**Acciones en DSH**
+- Creado `METODO/SINCRONIZAR_ENTORNOS.ps1` y su marca de lectura.
+- Actualizados `MAPA_REPOSITORIO.md`, `01_ESTADO_ACTUAL.md`, `03` (D-005) y `TAREAS.md`.
+
+**No se modificó** ninguna carpeta de OpenCode ni de Pi.
+
 ## 2026-12-08 · Revisión inicial (lectura)
 
 **Entornos leídos**

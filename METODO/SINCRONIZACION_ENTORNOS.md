@@ -25,8 +25,18 @@ convive con el resto: es un caos ordenado. Por eso:
   decisión (`D-###`). Hasta entonces, cada entorno mantiene su rol actual y nadie lo cambia por su
   cuenta.
 
-## 2. Cadencia
+### 1.1 Qué significa «sincronízate»
 
+Cuando David dice «sincronízate», no es solo GitHub. Son tres pasos:
+
+1. **GitHub:** `git pull --no-rebase`, comprobar remoto, rama y divergencia.
+2. **Espacios de trabajo:** ejecutar `METODO/SINCRONIZAR_ENTORNOS.ps1`, que lista lo creado o
+   modificado en `C:\Users\David\.opencode\opencodeworkplace` y `C:\Users\David\.pi\piwork` desde la
+   última lectura, y **leer** lo nuevo (solo lectura, nunca escribir allí).
+3. **Integrar:** resumir los cambios, registrar la revisión y actualizar mapa, tablero o proyecto si
+   la charla o el cambio lo justifican.
+
+## 2. Cadencia
 - **Ventana de 5 días: de domingo a jueves.** Al menos **una revisión de sincronización** por
   ventana.
 - **A petición de David**, en cualquier momento y sin esperar a la ventana.
