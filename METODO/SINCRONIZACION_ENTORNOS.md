@@ -77,7 +77,7 @@ Apoyos, no gestores. Ninguno decide por el proyecto ni sustituye a la memoria do
 | **Gemini, DeepSeek, GPT** (chat en navegador) | Segunda opinión, explicaciones, contraste. | Copiar solo lo verificado; citar; no volcar datos privados. |
 | **Perplexity** | Búsqueda con fuentes y comparación rápida. | Se contrasta con las fuentes originales. |
 | **NotebookLM** | Estudiar documentación aportada y preparar resúmenes. | Solo con documentos que David aporte. |
-| **LM Studio** (modelos locales) | Crecer en conocimiento sin depender de la nube. | En este equipo (8 GB) solo modelos pequeños; si no es viable, no bloquea el método. |
+| **LM Studio** (modelos locales) | Crecer en conocimiento sin depender de la nube. | Aparcado: no se instala inicialmente en 8 GB. |
 
 Reglas:
 

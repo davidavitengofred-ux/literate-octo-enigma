@@ -37,8 +37,12 @@ Sin ficha no se instala. La decisión de incorporar es de nivel **ámbar**.
 | Git | Versionado y recuperación. | 0 € | Historial local. | En uso |
 | Playwright MCP | Navegador Chrome desde DSH. | 0 € | Pestañas del navegador. | En pruebas (DNS pendiente) |
 | NotebookLM | Estudiar documentación. | 0 € | Documentos que se suban. | Disponible |
-| LM Studio | Conocimiento local. | 0 € | Modelos en disco. | Pendiente de viabilidad (8 GB) |
+| LM Studio | Conocimiento local. | 0 € | Modelos en disco. | **Aparcado**: no se instala inicialmente (8 GB) |
 | Gemini / DeepSeek / GPT / Perplexity | Contraste y búsqueda. | 0 € | Texto que se les envíe. | Disponible |
+
+Nota: el PC es centro documental y de ejecución ligera; la inteligencia se ejecuta en servicios
+externos. No se instalan modelos locales, servidores, bases de datos complejas ni automatizaciones
+permanentes al principio ([método §13](METODO_DE_TRABAJO.md)).
 
 ## 4. Revisión
 

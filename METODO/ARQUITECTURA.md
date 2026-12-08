@@ -177,8 +177,10 @@ Opcionales y sustituibles. Ninguna es el gestor del proyecto.
 | `web_search` / `web_fetch` | Buscar y leer fuentes actuales. | Se citan las URL. |
 | `pwsh` | Comprobar resultados y ejecutar pruebas. | Nada destructivo sin permiso. |
 | Git | Versionar y recuperar. | Sin `push` ni reescritura de historia sin permiso. |
-| **LM Studio** | Modelos locales para crecer en conocimiento. | En 8 GB, solo modelos pequeños; si no es viable, no bloquea. |
 | **Gemini / DeepSeek / GPT / Perplexity** | Segunda opinión y búsqueda con fuentes. | Se cita la fuente; nada privado. |
+
+Inventario y fichas: [`POLITICA_HERRAMIENTAS.md`](POLITICA_HERRAMIENTAS.md). El PC es centro
+documental; la inteligencia se ejecuta en servicios externos, sin modelos locales al principio.
 
 Los tres entornos (DSH, OpenCode y Pi) se sincronizan según
 [`SINCRONIZACION_ENTORNOS.md`](SINCRONIZACION_ENTORNOS.md): al menos una revisión por ventana de

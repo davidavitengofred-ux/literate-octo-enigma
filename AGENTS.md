@@ -89,6 +89,8 @@ Reglas prácticas:
   evidencia.
 - Un error sigue [`METODO/PROTOCOLO_INCIDENCIAS.md`](METODO/PROTOCOLO_INCIDENCIAS.md); una decisión
   equivocada no se reescribe: se marca como sustituida y se propone la corrección.
+- Seguridad documental: no apruebes tus propios cambios, muestra antes/después en cada propuesta y
+  no compartas datos sensibles sin permiso ([`METODO/SEGURIDAD_DOCUMENTOS.md`](METODO/SEGURIDAD_DOCUMENTOS.md)).
 - `01_ESTADO_ACTUAL.md` dice lo hecho y comprobado; el plan no es la realidad.
 - No crees proyectos ni rehagas su documentación sin que David lo pida.
 - Cada sesión termina con el **informe de continuidad** de seis preguntas

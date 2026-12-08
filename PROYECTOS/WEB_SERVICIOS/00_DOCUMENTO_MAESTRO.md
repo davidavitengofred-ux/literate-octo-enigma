@@ -51,8 +51,8 @@ reparación de maquinaria de 2 tiempos en Morata de Jalón y contacte por WhatsA
 WhatsApp, teléfono y correo, formulario o enlace de contacto, calendario de citas, SEO local básico
 y publicación en el dominio.
 
-**Fuera (a propósito):** tienda online, pagos, blog, multiidioma, panel de administración, reservas
-automáticas complejas y aplicación móvil.
+**Fuera de la V1 (para más adelante, si aporta):** tienda online, pagos, blog, multiidioma, panel de
+administración, reservas automáticas complejas y aplicación móvil.
 
 ## 6. Usuarios
 
@@ -116,3 +116,14 @@ lenta; valoran cercanía y confianza.
 | Fecha | Qué se aprobó | Decisión | Notas |
 |---|---|---|---|
 | — | Objetivo del proyecto | G0 pendiente | `03_REGISTRO_DECISIONES.md` |
+
+## 13. Visión y productización
+
+- **V1:** la web de servicios de este proyecto, sencilla y rápida.
+- **Extras futuros:** tienda online, calendario avanzado, testimonios. No entran hasta cerrar la V1
+  (G6) y solo si el uso lo justifica.
+- **Replicabilidad:** esta web será la base de una **plantilla** (estructura, textos, checklist de
+  publicación y costes) para crear webs de otros negocios de la zona.
+- **Monetización:** posible servicio de creación y mantenimiento con esa plantilla.
+- **Condición:** ni la tienda ni la plantilla se construyen dentro de este proyecto; se valoran como
+  proyecto aparte cuando la V1 esté cerrada.

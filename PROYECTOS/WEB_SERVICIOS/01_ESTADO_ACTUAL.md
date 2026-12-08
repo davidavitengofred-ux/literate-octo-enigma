@@ -88,3 +88,5 @@ Aprobación de G0; después, abrir la fase 1 (viabilidad: hosting, dominio y SEO
 | 2026-12-08 | Blog con consejos de mantenimiento | No aporta a la V1; más mantenimiento |
 | 2026-12-08 | Testimonios de clientes | Necesita clientes reales primero |
 | 2026-12-08 | Reserva automática con calendario embebido | Empezar con enlace sencillo |
+| 2026-12-08 | Tienda online | Solo después de cerrar la V1 |
+| 2026-12-08 | Plantilla replicable para otros negocios | Proyecto aparte, tras validar esta web |

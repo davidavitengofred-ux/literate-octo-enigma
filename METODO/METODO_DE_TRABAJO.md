@@ -1,6 +1,6 @@
 # Método de trabajo por fases
 
-> **Versión:** 1.6 · **Fecha:** 2026-12-08 · **Titular:** David
+> **Versión:** 1.7 · **Fecha:** 2026-12-08 · **Titular:** David
 > **Ámbito:** todos los proyectos de `C:\Users\David\.dsh\dshworkplace`, con cualquier IA.
 > Este documento es la referencia única. Si otro documento o una herramienta dice algo distinto,
 > manda este.
@@ -269,6 +269,9 @@ Procedimientos en dos niveles: [`SKILLS.md`](SKILLS.md).
 **Excepción importante:** una IA puede preparar la modificación de un documento para que David la
 revise, pero **no puede darla por aprobada** por el hecho de haberla escrito.
 
+Detalle operativo (permisos por acción, versiones y datos sensibles):
+[`SEGURIDAD_DOCUMENTOS.md`](SEGURIDAD_DOCUMENTOS.md).
+
 ---
 
 ## 12. Cómo se empieza un proyecto
@@ -285,24 +288,20 @@ revise, pero **no puede darla por aprobada** por el hecho de haberla escrito.
 ## 13. Entorno y restricciones
 
 - Windows 11, Intel i5, 8 GB de RAM.
-- Sin modelos locales ni servidores propios.
+- El PC es **centro de gestión documental y ejecución ligera**; la inteligencia se ejecuta en
+  servicios externos.
+- **No se instala al principio:** modelos de IA locales, servidores propios, bases de datos
+  complejas, plataformas de agentes que consuman mucha memoria, automatizaciones permanentes ni
+  sistemas que exijan programación avanzada.
 - Presupuesto inicial 0 €; techo aproximado de 10 €/mes y solo si aporta valor demostrable.
 - Todo el método vive en Markdown dentro de la carpeta de trabajo y se versiona con git.
 
 ### 13.1 Herramientas
 
-| Uso | Herramienta | Coste |
-|---|---|---|
-| Trabajo diario, agentes y comprobaciones | DSH (GUI Web local) con subagentes y skills | Gratis (local) |
-| Auditoría independiente | Subagente de DSH con contexto fresco | 0 € |
-| Documentación | Markdown y un editor de texto | 0 € |
-| Trazabilidad | Git local | 0 € |
-| Investigación | `web_search` / `web_fetch` y navegador | 0 € |
-| Contraste externo | Gemini, DeepSeek, GPT y Perplexity (chat en navegador) | 0 € |
-| Conocimiento local | LM Studio con modelo pequeño | 0 € |
-
-No se instala nada que no resuelva un problema real del proyecto. Cualquier herramienta de pago se
-propone antes, con su coste y la alternativa gratuita.
+El inventario, las fichas y las reglas de incorporación están en
+[`POLITICA_HERRAMIENTAS.md`](POLITICA_HERRAMIENTAS.md). No se instala nada que no resuelva un
+problema real; cualquier herramienta de pago se propone antes, con su coste y la alternativa
+gratuita.
 
 ### 13.2 Copias de seguridad
 
