@@ -52,3 +52,55 @@
 - Rutas absolutas `C:\...` en las órdenes cuando la carpeta no sea la de trabajo.
 - Entrega archivos finales con ruta enlazada; usa `present` solo para entregables (documentos, imágenes, hojas de cálculo).
 - Si una operación falla por el sandbox, no la reintentes por otra vía: pide la aprobación o propón una alternativa.
+
+## 5. Método de trabajo (obligatorio)
+
+Todo proyecto de esta carpeta se trabaja con el método de [`METODO/METODO_DE_TRABAJO.md`](METODO/METODO_DE_TRABAJO.md)
+y el protocolo de [`METODO/PROTOCOLO_DE_TAREA.md`](METODO/PROTOCOLO_DE_TAREA.md). No son
+sugerencias: son las reglas de la casa.
+
+1. **Un proyecto, un objetivo principal** y un resultado final verificable.
+2. **Fases con puerta (stage gate):** no se pasa a la siguiente sin cerrar, documentar y que David
+   apruebe. Gates: G0 objetivo, G1 viabilidad, G2 diseño, G3 entregables, G4 sin fallos críticos,
+   G5 aceptación, G6 cierre.
+3. **Una sola documentación de referencia**, leída por DSH; no se mantienen copias de la verdad en
+   otros sitios.
+4. **Todo queda registrado:** decisiones, incidencias, pruebas y cambios.
+5. **David conserva el control:** la IA investiga, propone, ejecuta y comprueba; no cambia el
+   objetivo, el alcance, el diseño ni el presupuesto por su cuenta.
+
+La organización tiene **cuatro capas**: cerebro coordinador (la IA de la sesión, entendida como
+función y no como producto), equipo de especialistas (investigador, desarrollador, auditor y
+documentalista), memoria central (estos documentos) y control humano (David). El coordinador no
+aprueba: reparte, comprueba y pide permiso. Los detalles están en
+[`METODO/ARQUITECTURA.md`](METODO/ARQUITECTURA.md).
+
+En cada tarea, sigue los siete pasos: **consultar → proponer → autorizar → ejecutar → verificar →
+documentar → entregar**. Antes de actuar sobre un proyecto, lee su `00_DOCUMENTO_MAESTRO.md`, su
+`01_ESTADO_ACTUAL.md`, la ficha de la fase en curso y las decisiones abiertas.
+
+Estados de la información: `[CONFIRMADO]`, `[HIPÓTESIS]`, `[PROPUESTA]`, `[APROBADO]`. Solo David
+aprueba. **El silencio no aprueba** y una propuesta no se implementa.
+
+Reglas prácticas:
+
+- No marques nada como terminado sin evidencia registrada en `05_REGISTRO_PRUEBAS.md`.
+- `01_ESTADO_ACTUAL.md` dice lo hecho y comprobado; el plan no es la realidad.
+- No crees proyectos ni rehagas su documentación sin que David lo pida.
+- Cada sesión termina con el **informe de continuidad** de seis preguntas
+  ([protocolo](METODO/PROTOCOLO_DE_TAREA.md)); la siguiente empieza exactamente ahí.
+- Permisos: **verde** (actuar), **ámbar** (consultar antes), **rojo** (prohibido sin autorización
+  expresa); detalle en el [método §11](METODO/METODO_DE_TRABAJO.md).
+- Sincroniza los tres entornos (DSH, OpenCode y Pi) al menos una vez por ventana **domingo–jueves**, o
+  cuando David lo pida; protocolo en [`METODO/SINCRONIZACION_ENTORNOS.md`](METODO/SINCRONIZACION_ENTORNOS.md).
+- Al cerrar una tarea, actualiza estado y registros, y propón un commit en español.
+
+## 6. Estructura de la carpeta de trabajo
+
+```
+AGENTS.md                  Este archivo: identidad, entorno y método.
+METODO/                    Método, protocolo, plantillas y script de proyecto nuevo.
+PROYECTOS/                 Un proyecto por carpeta, con su documentación maestra.
+```
+
+Cualquier cambio en el método o en sus plantillas requiere aprobación de David.

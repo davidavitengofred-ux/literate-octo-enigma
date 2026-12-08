@@ -27,3 +27,9 @@ desktop.ini
 *.log
 *.tmp
 tmp/
+
+# Salidas del navegador (Playwright MCP)
+.playwright/
+.chrome-*/
+.chrome-*.html
+.chrome-*.err
