@@ -27,3 +27,6 @@ __pycache__/
 .opencode/
 .dsh/
 
+# Salidas de Playwright
+.playwright/
+
