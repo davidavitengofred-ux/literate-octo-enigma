@@ -1,0 +1,14 @@
+# Carpeta de fuentes y documentación técnica
+
+Coloca aquí:
+- Manuales, PDFs, specs descargados
+- Enlaces de referencia (archivos .md con URLs + fecha acceso)
+- Capturas de pantalla de investigación
+- Briefs originales de clientes
+- Cualquier material de referencia que no sea documentación maestra del proyecto
+
+Ejemplo de archivo de enlaces:
+```
+# Referencias — [Tema]
+1. [Título](URL) — Accedido YYYY-MM-DD — Relevancia: 5/5 — Nota: [resumen]
+```

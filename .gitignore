@@ -1,0 +1,29 @@
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Node
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Archivos de diagnóstico
+*_diagnostico*.png
+*_error*.png
+*_maps.png
+
+# Sincronización: no trackear carpetas de otros entornos
+.opencode/
+.dsh/
+

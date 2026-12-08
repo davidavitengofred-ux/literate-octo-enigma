@@ -1,0 +1,57 @@
+CHARLA — Proyecto Página de Servicios (Proyecto B)
+Fecha: 08/12/2026 22:45
+Participante: David + OpenCode
+
+---
+
+IDEA / CONTEXTO:
+Sesión de charla para definir datos pendientes del Proyecto B (web de servicios de reparación de máquinas agrícolas en Morata de Jalón).
+
+---
+
+RESPUESTAS A PREGUNTAS PENDIENTES:
+
+1. NOMBRE COMERCIAL: Ebrozar
+   - Ya estaba implícito en el dominio ebrozar.es
+   - Confirmado como nombre comercial oficial
+
+2. TELÉFONO: Pendiente de asignar
+   - Se asignará más adelante
+   - No hay prisa, pero es necesario antes del despliegue
+
+3. WHATSAPP: Pendiente
+   - Hay que crear el botón de WhatsApp en la web
+   - Bot de WhatsApp: más adelante (no ahora)
+   - Prioridad: botón simple de WhatsApp primero, bot automático después
+
+4. TIEMPO SEMANAL: Irregular
+   - Algunas semanas: 1 hora al día
+   - Otros días: 4 horas
+   - Otros días: no conectar
+   - Sin horario fijo ni compromiso de tiempo constante
+   - Implicación: el proyecto avanza a ritmo variable, sin presión por calendario
+
+---
+
+DECISIONES:
+- Nombre comercial: Ebrozar → Aprobado
+- Teléfono: pendiente
+- WhatsApp botón: pendiente (prioridad alta antes del despliegue)
+- WhatsApp bot: pendiente (fase futura)
+- Tiempo: irregular, sin compromiso fijo
+
+---
+
+PENDIENTES DEL PROYECTO B:
+1. Crear código oficial aquí (OpenCode)
+2. Definir teléfono real
+3. Crear botón WhatsApp
+4. Subir foto del comercio
+5. Configurar Formspree
+6. Desplegar en Netlify/Vercel
+7. Configurar DNS en DonDominio
+8. Verificar SEO local
+
+---
+
+PRÓXIMA CHARLA: (pendiente de definir tema)

@@ -1,0 +1,47 @@
+ÍNDICE DE MEMORIA - ENTORNO DE TRABAJO PI
+==========================================
+Fecha de creación: 2024-12-03
+Ruta base: C:\Users\David\.pi\piwork
+Carpeta de charlas: C:\Users\David\.pi\piwork\charlas
+
+ESTADO ACTUAL
+-------------
+- Sesión inicial configurada (2024-12-03).
+- Carpeta de charlas creada.
+- Sistema de memoria persistente basado en archivos .txt definido.
+- Proyecto activo: Página web de servicios de reparación (Morata de Jalón).
+- Skills de Pi integradas para el proyecto: brand-landingpage, ui-design (responsive, visual-design-foundations, design-system-patterns, web-component-design, interaction-design, accessibility-compliance), cicd-automation (github-actions-templates, deployment-pipeline-design, gitlab-ci-patterns, secrets-management), content-marketing (social-evidence-research), developer-essentials (git-advanced-workflows, code-review-excellence, debugging-strategies, error-handling-patterns).
+
+IDEAS PRINCIPALES
+-----------------
+1. Cada conversación con Pi se guarda como archivo .txt en esta carpeta.
+2. Al iniciar sesión, Pi lee todos los .txt para recuperar contexto.
+3. Se busca un agente/asesor con memoria consistente, no solo historial de chat.
+4. Interés en skill de memoria persistente (tipo Hermes) para pi.dev.
+5. Cada sesión de Pi debe ejecutar iniciar-sesion-proyecto.sh antes de trabajar.
+
+PENDIENTES
+----------
+- [ ] Evaluar si existe skill de memoria para pi.dev (Hermes memory o similar).
+- [ ] Definir formato estándar para los archivos charla_YYYYMMDD.txt.
+- [ ] Automatizar lectura de índice al iniciar sesión (depende de pi.dev).
+- [ ] Fase 1: Definir marca y estructura de la página (brand-landingpage, visual-design-foundations).
+- [ ] Fase 2: Desarrollo frontend responsive y componentes (responsive-design, web-component-design, interaction-design, accessibility-compliance).
+- [ ] Fase 3: Contenido local y SEO (social-evidence-research, seo-content-creation).
+- [ ] Fase 4: CI/CD y despliegue (github-actions-templates, deployment-pipeline-design, secrets-management).
+
+PROYECTOS EN CURSO
+------------------
+- Página web de servicios de reparación (mini máquinas 2 tiempos) — Morata de Jalón.
+  Brief: C:/Users/David/.pi/piwork/pagina web servicios/IDEAS_Y_BRIEF.md
+  Skills activas: C:/Users/David/.pi/piwork/pagina web servicios/SKILLS_ACTIVAS_PROYECTO.md
+  Script de sesión: C:/Users/David/.pi/piwork/pagina web servicios/iniciar-sesion-proyecto.sh
+
+RECORDATORIOS DIFERIDOS
+-----------------------
+- Ninguno aún.
+
+ÚLTIMA SESIÓN
+-------------
+2024-12-03: Configuración de entorno de trabajo y carpeta de charlas.
+2026-12-04: Integración de skills de Pi para el proyecto de página web de servicios. Revisión de agents/plugins y creación de SKILLS_ACTIVAS_PROYECTO.md + iniciar-sesion-proyecto.sh.
