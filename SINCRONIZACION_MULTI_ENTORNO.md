@@ -35,7 +35,7 @@
 ## 3. Protocolo de sincronización
 
 ### Frecuencia
-- **Automática:** cada 5 días (de domingo a jueves), revisar al menos una vez.
+- **Sincronización semanal:** una vez por semana, OpenCode, Pi y DSH se sincronizan entre sí.
 - **Bajo demanda:** cuando el usuario solicite sincronización explícitamente.
 
 ### Qué se sincroniza
@@ -43,13 +43,15 @@
 2. **Procesos:** cambios en el método, protocolo o plantillas.
 3. **Proyectos:** avances en proyectos activos (ej: web de servicios).
 4. **Skills y herramientas:** nuevas incorporaciones o retiradas.
+5. **Charlas:** ideas guardadas en `.pi\piwork\charlas\` (leer una vez por semana).
 
 ### Cómo se sincroniza
 1. Leer los archivos maestros de los tres entornos.
-2. Comparar: ¿hay cambios en uno que deban reflejarse en los otros?
-3. Detectar conflictos: si dos entornos tienen decisiones distintas, escalar al usuario.
-4. Actualizar los archivos maestros correspondientes.
-5. Registrar la sincronización en `HISTORIAL_SESIONES.md`.
+2. Leer todos los `.txt` de `.pi\piwork\charlas\` (ideas del usuario).
+3. Comparar: ¿hay cambios en uno que deban reflejarse en los otros?
+4. Detectar conflictos: si dos entornos tienen decisiones distintas, escalar al usuario.
+5. Actualizar los archivos maestros correspondientes.
+6. Registrar la sincronización en `HISTORIAL_SESIONES.md`.
 
 ### Reglas de sincronización
 - **No se borra información:** si hay conflicto, se registra y se pide decisión al usuario.
@@ -81,7 +83,36 @@
 
 ---
 
-## 5. Registro de sincronizaciones
+## 5. Sistema de charlas (ideas del usuario)
+
+### Dónde
+`C:\Users\David\.pi\piwork\charlas\`
+
+### Qué es
+Carpeta donde el usuario guarda todas sus ideas en formato `.txt`. Es el "por qué y cómo" del proyecto y de los futuros.
+
+### Cómo funciona
+1. **Cuando el usuario diga:** "vamos a hacer un pront de una charla" o "vamos a charlar [idea]"
+2. **La IA interpreta** todo lo que venga después como un prompt/idea.
+3. **Lo guarda** como archivo `.txt` en `.pi\piwork\charlas\`
+4. **Formato de nombre:** `charla_YYYYMMDD_HHMM.txt` (fecha y hora del momento)
+5. **Todos los archivos** empiezan por la instrucción "charla"
+
+### Sincronización semanal
+- **Una vez por semana**, OpenCode lee todos los `.txt` de la carpeta `charlas/`
+- Extrae: ideas principales, pendientes, decisiones, cambios de dirección
+- Integra lo relevante en la memoria del proyecto
+- Registra la lectura en `HISTORIAL_SESIONES.md`
+
+### Ejemplo de uso
+```
+Usuario: "vamos a charlar sobre cómo monetizar las webs de la zona"
+IA: guarda charla_20261209_1430.txt con esa idea
+```
+
+---
+
+## 6. Registro de sincronizaciones
 
 | # | Fecha | Entornos revisados | Cambios detectados | Acciones tomadas |
 |---|-------|-------------------|--------------------|-----------------|

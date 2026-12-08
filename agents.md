@@ -113,10 +113,23 @@ Ejecutar en este orden:
 
 Tres entornos colaboran: OpenCode (este), Pi (`\.pi\piwork`) y DSH (`\.dsh\dshworkplace`).
 
-- **Frecuencia:** cada 5 días (domingo a jueves) o bajo demanda.
+- **Frecuencia:** semanal (una vez por semana) o bajo demanda.
 - **Protocolo:** `SINCRONIZACION_MULTI_ENTORNO.md`
 - **Referencia:** `REFERENCIA_SISTEMAS_OTROS_ENTORNOS.md`
 - **Regla:** no modificar los otros entornos sin necesidad; solo leer y sincronizar.
+
+---
+
+## Sistema de charlas
+
+El usuario guarda ideas en `.pi\piwork\charlas\` como `.txt`.
+
+**Cuando diga "vamos a charlar [idea]":**
+1. Interpretar todo lo que venga después como un prompt.
+2. Guardar como `charla_YYYYMMDD_HHMM.txt` en `.pi\piwork\charlas\`.
+3. Todos los archivos empiezan por "charla".
+
+**Sincronización semanal:** leer todos los `.txt` de `charlas/` una vez por semana e integrar lo relevante.
 
 ---
 

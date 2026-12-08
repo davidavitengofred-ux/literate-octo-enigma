@@ -29,6 +29,8 @@
 | 23 | Integrar brief de Pi como Proyecto B oficial en `PROYECTO_B_WEB_SERVICIOS/` | 2026-12-09 | Brief coherente con sistema, responde 4 de 5 preguntas pendientes | Usuario | Aprobado |
 | 24 | Código oficial del Proyecto B vive en OpenCode; Pi guarda lo suyo en `.pi\piwork` (sin sincronizar) | 2026-12-09 | Clarificación del usuario: entornos separados, código oficial aquí | Usuario | Aprobado |
 | 25 | Resumen de D: es de sesión abandonada (proyecto Astro ya no existe); datos útiles extraídos | 2026-12-09 | Presupuesto, legal y checklist del resumen se integran como referencia | Usuario | Aprobado |
+| 26 | Sincronización semanal entre OpenCode, Pi y DSH (antes cada 5 días) | 2026-12-09 | Clarificación del usuario: sincronización semanal | Usuario | Aprobado |
+| 27 | Sistema de charlas: ideas en `.pi\piwork\charlas\` como `.txt` con prefijo "charla" | 2026-12-09 | Flujo de trabajo del usuario para guardar ideas | Usuario | Aprobado |
 
 ## Decisiones pendientes
 
