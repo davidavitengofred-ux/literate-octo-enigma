@@ -52,8 +52,9 @@ reparación de maquinaria de 2 tiempos en Morata de Jalón y contacte por WhatsA
 WhatsApp, teléfono y correo, formulario o enlace de contacto, calendario de citas, SEO local básico
 y publicación en el dominio.
 
-**Fuera de la V1 (para más adelante, si aporta):** tienda online, pagos, blog, multiidioma, panel de
-administración, reservas automáticas complejas y aplicación móvil.
+**Fuera de la V1, pero previsto (no aparcado):** tienda online en una fase posterior del proyecto.
+Pagos, blog, multiidioma, panel de administración, reservas complejas y app móvil quedan como extras
+opcionales.
 
 ## 6. Usuarios
 
@@ -120,11 +121,13 @@ lenta; valoran cercanía y confianza.
 
 ## 13. Visión y productización
 
-- **V1:** la web de servicios de este proyecto, sencilla y rápida.
-- **Extras futuros:** tienda online, calendario avanzado, testimonios. No entran hasta cerrar la V1
-  (G6) y solo si el uso lo justifica.
-- **Replicabilidad:** esta web será la base de una **plantilla** (estructura, textos, checklist de
-  publicación y costes) para crear webs de otros negocios de la zona.
-- **Monetización:** posible servicio de creación y mantenimiento con esa plantilla.
-- **Condición:** ni la tienda ni la plantilla se construyen dentro de este proyecto; se valoran como
-  proyecto aparte cuando la V1 esté cerrada.
+- **V1:** la web de servicios de este proyecto, sencilla y rápida, en `ebrozar.es`.
+- **Producto:** la web de servicios es lo que se quiere **monetizar**. Al cerrar y validar la V1 se
+  extrae una **plantilla replicable** (estructura, textos, checklist de publicación y costes) para
+  vender webs a otros negocios de la zona.
+- **Tienda online:** **no está aparcada**. Es una fase posterior del mismo proyecto: se implementa
+  cuando la V1 esté estable y el entorno sea el adecuado. Al principio, `ebrozar.es` será la web de
+  servicios con tienda online futura.
+- **Monetización:** venta de la web de servicios como producto y su mantenimiento; la tienda llega
+  después.
+- **Condición:** la plantilla se extrae tras el cierre (G6); la tienda no retrasa ni sustituye la V1.

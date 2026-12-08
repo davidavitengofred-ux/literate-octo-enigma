@@ -97,3 +97,12 @@
 | Gate | Fecha | Decisión | Observaciones |
 |---|---|---|---|
 | G0 | 2026-12-08 | Aprobada (D-003) | Objetivo y resultado verificable aprobados |
+
+## 7. Roadmap posterior (previsto, no aparcado)
+
+| Etapa | Qué | Cuándo |
+|---|---|---|
+| 1 | Cierre de la V1 (`ebrozar.es` con la web de servicios) | G6 |
+| 2 | Extraer la **plantilla replicable** y convertirla en producto vendible | Tras G6 |
+| 3 | **Tienda online** de `ebrozar.es` | Fase posterior, cuando la V1 esté estable y el entorno sea adecuado |
+| 4 | Replicar la plantilla en otros negocios de la zona | Con la plantilla probada |

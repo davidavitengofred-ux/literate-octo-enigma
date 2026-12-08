@@ -78,5 +78,6 @@ Después:
 | 1.7 | 2026-12-08 | Se añade la seguridad documental y se fija el equipo como centro documental ligero (sin modelos locales al principio). LM Studio queda aparcado. |
 | 1.8 | 2026-12-08 | Se añade la comprobación de arranque del remoto de GitHub y de los plugins y skills acordados. |
 | 1.9 | 2026-12-08 | Se añaden las charlas: lectura semanal de ideas y guardado de prompts como `charla_AAAAMMDD_HHMM.txt`. |
+| 1.10 | 2026-12-08 | Push automático tras cada commit y visión de producto de `WEB_SERVICIOS`: plantilla replicable y tienda online como fase posterior. |
 
 Cualquier cambio en el método se propone como una decisión más y necesita la aprobación de David.

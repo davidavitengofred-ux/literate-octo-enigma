@@ -24,7 +24,7 @@
 - **Perfil:** `web` (`C:\Users\David\.dsh\profiles\web`), bundles: `dsh-base`, `dsh-web-app`, `dsh-experimental-auto-review`.
 - **GUI Web:** <http://127.0.0.1:3080>.
 - **Carpeta de trabajo:** `C:\Users\David\.dsh\dshworkplace`.
-- **Sandbox:** política `workspace-write` (solo se escribe dentro de la carpeta de trabajo; fuera hace falta aprobación).
+- **Sandbox:** según la política de la sesión (hoy `danger-full-access`, sin aprobaciones).
 - **Git:** `2.56.1.windows.2`, en `C:\Program Files\Git\cmd\git.exe`.
 
 ## 3. Configuración git de las sesiones
@@ -39,15 +39,16 @@
 
 - **Remoto:** `https://github.com/davidavitengofred-ux/dshworkplace.git` (privado). La rama `main`
   sigue a `origin/main`.
-- **HTTPS:** este equipo necesita `http.sslBackend=openssl` para git por HTTPS (ya configurado en
-  local). Las credenciales salen de `gh`.
+- **Push automático:** tras cada commit, se sube a `origin main` sin pedir permiso. Nunca `--force`,
+  nunca reescribir historia, nunca otras ramas.
 
 ### Reglas git para el agente
 
 1. Trabaja solo dentro de `C:\Users\David\.dsh\dshworkplace`; comprueba con `git rev-parse --show-toplevel` que la raíz es la carpeta de trabajo.
 2. No toques `C:\Users\David\.git` ni configuraciones globales salvo que te lo pida.
 3. Commits pequeños y temáticos, en español, en imperativo (`añade`, `corrige`, `actualiza`).
-4. No hagas `push`, `rebase`, `reset --hard` ni `commit --amend` sin confirmación.
+4. El `push` es automático tras cada commit; prohibido `--force`, reescribir historia o tocar otras
+   ramas.
 5. Antes de commitear, revisa `git status` y `git diff --stat`.
 6. En Windows, `git` falla si el sandbox intenta capturar su salida por tubería: ejecuta los comandos sin `|` (usa `git -C <ruta> …` y lee la salida directa).
 

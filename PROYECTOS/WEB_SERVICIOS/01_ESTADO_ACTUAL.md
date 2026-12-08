@@ -37,7 +37,7 @@
 | Nombre comercial | 2026-12-08 | Decisión de David |
 | Foto del local | 2026-12-08 | Archivo de imagen real |
 | Datos de contacto definitivos | 2026-12-08 | Teléfono, WhatsApp y correo reales |
-| DNS de `ebrozar.es` | 2026-12-08 | Acceso a DonDominio (fase 1) |
+| DNS de `ebrozar.es` | 2026-12-08 | Configurarlo; el acceso a DonDominio está disponible |
 
 ## 5. Incidencias abiertas
 
@@ -88,5 +88,3 @@ Abrir la fase 1: hosting gratuito, DNS y términos de búsqueda locales (T-101 a
 | 2026-12-08 | Blog con consejos de mantenimiento | No aporta a la V1; más mantenimiento |
 | 2026-12-08 | Testimonios de clientes | Necesita clientes reales primero |
 | 2026-12-08 | Reserva automática con calendario embebido | Empezar con enlace sencillo |
-| 2026-12-08 | Tienda online | Solo después de cerrar la V1 |
-| 2026-12-08 | Plantilla replicable para otros negocios | Proyecto aparte, tras validar esta web |
