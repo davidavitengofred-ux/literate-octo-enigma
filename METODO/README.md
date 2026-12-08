@@ -18,6 +18,7 @@
 | [`POLITICA_HERRAMIENTAS.md`](POLITICA_HERRAMIENTAS.md) | Cuándo incorporar cada herramienta y ficha obligatoria. |
 | [`SEGURIDAD_DOCUMENTOS.md`](SEGURIDAD_DOCUMENTOS.md) | Permisos por acción, versiones, propuestas con antes/después y datos sensibles. |
 | [`CHARLAS.md`](CHARLAS.md) | Lectura semanal de las ideas del proyecto y cómo guardar un prompt como charla. |
+| [`../MAPA_REPOSITORIO.md`](../MAPA_REPOSITORIO.md) | Mapa del repositorio compartido: zonas, dueños y qué es canónico. |
 | [`TAREAS.md`](../TAREAS.md) | Tablero común de tareas de todos los proyectos. |
 | `PLANTILLAS/` | Plantillas para crear la documentación de un proyecto. |
 | `NUEVO_PROYECTO.ps1` | Script que crea la estructura y los documentos de un proyecto nuevo a partir de las plantillas. |

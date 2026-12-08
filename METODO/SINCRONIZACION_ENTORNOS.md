@@ -12,11 +12,18 @@
 | **OpenCode** | `C:\Users\David\.opencode\opencodeworkplace` | OpenCode | Por decidir |
 | **Pi** | `C:\Users\David\.pi\piwork` | Pi | Por decidir |
 
+Los tres publican en el **mismo repositorio** de GitHub. El contenido de cada entorno se copia aquí y
+convive con el resto: es un caos ordenado. Por eso:
+
+- **No se borra ni se mueve** nada de otra zona; se ordena con [`MAPA_REPOSITORIO.md`](../MAPA_REPOSITORIO.md).
+- Antes de escribir, `git pull`; después, commit y push.
+- Cada zona tiene dueño; los demás leen.
+
+- Cada entorno escribe **en su zona**; los demás leen. DSH no reescribe lo de Pi/OpenCode sin
+  permiso, y ellos no reescriben lo de DSH.
 - Los roles, y si se trabaja **en serie o en paralelo**, los decide David y se registran como
   decisión (`D-###`). Hasta entonces, cada entorno mantiene su rol actual y nadie lo cambia por su
   cuenta.
-- DSH es el entorno de **escritura** por defecto. Los otros dos se **leen** salvo autorización
-  expresa de David.
 
 ## 2. Cadencia
 

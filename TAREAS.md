@@ -41,3 +41,4 @@
 | WEB-0005 | WEB_SERVICIOS | Tienda online de `ebrozar.es` (fase posterior, no aparcada) | BACKLOG | Coordinador | Plan aprobado tras cerrar la V1 | — | 2026-12-08 |
 | WEB-0006 | WEB_SERVICIOS | Plantilla replicable: producto a monetizar | BACKLOG | Coordinador | Extraída tras G6 y probada en un segundo negocio | — | 2026-12-08 |
 | SIS-0001 | SISTEMA | Definir la lista de plugins y skills acordados | BACKLOG | Coordinador | Lista aprobada y comprobada al inicio | — | 2026-12-08 |
+| SIS-0002 | SISTEMA | Mantener el mapa del repositorio compartido | READY | Documentalista | `MAPA_REPOSITORIO.md` actualizado en cada sincronización | — | 2026-12-08 |

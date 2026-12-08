@@ -39,6 +39,9 @@
 
 - **Remoto:** `https://github.com/davidavitengofred-ux/literate-octo-enigma.git`. La rama `main`
   sigue a `origin/main`. El repositorio unifica los tres entornos (DSH, OpenCode y Pi).
+- **Repo compartido:** los tres entornos publican aquí. No borres ni muevas archivos de otra zona:
+  ordena con [`MAPA_REPOSITORIO.md`](MAPA_REPOSITORIO.md). Antes de escribir, `git pull`; después,
+  commit y push.
 - **Push automático:** tras cada commit, se sube a `origin main` sin pedir permiso. Nunca `--force`,
   nunca reescribir historia, nunca otras ramas.
 
