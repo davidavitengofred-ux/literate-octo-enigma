@@ -95,10 +95,17 @@ Nivel por defecto: `full`
 
 ## Verificaciones al iniciar sesión
 
-1. **Git:** `git status` y `git remote -v` sin errores.
-2. **Rama:** Debe ser `main`.
-3. **Chrome:** Extensión de OpenCode activa (`chrome://extensions/`).
-4. **Leer primero:** `01_ESTADO_ACTUAL.md` y `PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md`.
+Ejecutar en este orden:
+
+1. **Git local:** `git status` sin errores.
+2. **Remoto:** `git remote -v` apunta a `literate-octo-enigma`.
+3. **Sincronización GitHub:** `git fetch origin` y comparar `git log HEAD..origin/main --oneline`. Si hay commits remotos sin bajar, avisar al usuario antes de continuar.
+4. **Rama:** Debe ser `main`.
+5. **Plugins y skills:** comprobar que Ponytail sigue activo (`/ponytail-help` responde). Cuando se incorporen plugins o skills nuevos, añadirlos aquí como punto de verificación.
+6. **Chrome:** Extensión de OpenCode activa (`chrome://extensions/`).
+7. **Leer primero:** `01_ESTADO_ACTUAL.md` y `PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md`.
+
+**Regla:** si GitHub no está sincronizado (commits locales sin push o remotos sin pull), se resuelve antes de empezar cualquier tarea.
 
 ---
 

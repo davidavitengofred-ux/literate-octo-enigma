@@ -2,7 +2,7 @@
 
 **Fecha:** 08-09 dic 2026  
 **Propietario:** davidavitengofred-ux  
-**Versión:** 2.0
+**Versión:** 3.0
 
 ---
 
@@ -68,11 +68,51 @@ Si aparece un problema, no se reinicia el proyecto: se abre una incidencia, se a
 - Compartir información privada.
 - Ejecutar acciones irreversibles o peligrosas.
 
-**Excepción importante:** la IA puede preparar una modificación de un documento para que la revises, pero no debe dar por aprobada una modificación simplemente porque ella misma la haya escrito.
+### Resumen rápido de permisos
+
+| Acción de la IA | Permiso |
+|-----------------|---------|
+| Leer documentación | Permitido |
+| Investigar y consultar fuentes | Permitido |
+| Preparar borradores | Permitido |
+| Modificar archivos de trabajo | Permitido dentro del encargo |
+| Proponer cambios oficiales | Permitido |
+| **Aprobar sus propios cambios** | **Prohibido** |
+| Borrar documentación oficial | Autorización expresa |
+| Comprar, contratar o enviar comunicaciones | Autorización expresa |
 
 ---
 
-## 5. Verificación
+## 5. Seguridad y control de documentos
+
+Reglas desde el primer día:
+
+1. **Los documentos oficiales tendrán versiones recuperables.** (Git ya lo hace en este repositorio.)
+2. **Las propuestas de modificación mostrarán el contenido anterior y el nuevo.** Nunca se reescribe en silencio.
+3. **Los registros de decisiones no se sobrescribirán para ocultar errores.** Se añade la corrección, se conserva el historial.
+4. **Los archivos sensibles no se compartirán con plataformas externas sin autorización.**
+5. **La sincronización con la nube no sustituye a una copia independiente.** GitHub es respaldo, no copia de seguridad aislada.
+
+---
+
+## 6. Requisitos del ordenador
+
+**Entorno:** Windows, Intel i5, 8 GB de RAM. El PC es un **centro de gestión documental y ejecución ligera**.
+
+No se instala inicialmente:
+
+- Modelos de IA locales.
+- Servidores propios.
+- Bases de datos complejas.
+- Plataformas de agentes que consuman mucha memoria.
+- Automatizaciones permanentes.
+- Sistemas que exijan conocimientos avanzados de programación.
+
+**La inteligencia se ejecuta principalmente en servicios externos.** Tu PC almacena, organiza y gestiona los documentos.
+
+---
+
+## 7. Verificación
 
 La IA debe demostrar que algo funciona, no solo decirlo:
 
@@ -83,7 +123,7 @@ La IA debe demostrar que algo funciona, no solo decirlo:
 
 ---
 
-## 6. Incidencias
+## 8. Incidencias
 
 Cuando surja un error:
 
@@ -96,7 +136,7 @@ Cuando surja un error:
 
 ---
 
-## 7. Memoria — Tres tipos
+## 9. Memoria — Tres tipos
 
 | Tipo | Contenido | Duración |
 |------|-----------|----------|
@@ -126,7 +166,7 @@ Cuando surja un error:
 
 ---
 
-## 8. Arquitectura de 4 capas
+## 10. Arquitectura de 4 capas
 
 ### CAPA 1: Cerebro Coordinador (Director del proyecto)
 Interpreta objetivos, organiza fases, asigna tareas, controla avances y solicita aprobaciones.
@@ -145,14 +185,14 @@ Interpreta objetivos, organiza fases, asigna tareas, controla avances y solicita
 Una misma IA puede desempeñar varios roles. No necesitamos pagar cuatro modelos.
 
 ### CAPA 3: Memoria central
-Archivos `.md` del repositorio (ver sección 7).
+Archivos `.md` del repositorio (ver sección 9).
 
 ### CAPA 4: Control humano
 Tú apruebas objetivos, decisiones importantes, cambios y resultados finales.
 
 ---
 
-## 9. Herramientas de apoyo
+## 11. Herramientas de apoyo
 
 | Herramienta | Función | Rol |
 |-------------|---------|-----|
@@ -162,7 +202,7 @@ Tú apruebas objetivos, decisiones importantes, cambios y resultados finales.
 
 ---
 
-## 10. Mecanismo de cierre de sesión
+## 12. Mecanismo de cierre de sesión
 
 Al terminar de trabajar, la IA coordinadora debe generar un **informe de continuidad** que responda:
 
@@ -201,7 +241,7 @@ Decisión que necesita al usuario:
 
 ---
 
-## 11. Construcción progresiva — 5 versiones
+## 13. Construcción progresiva — 5 versiones
 
 No pasaremos de versión por calendario. Pasaremos cuando la anterior haya superado sus pruebas.
 
@@ -251,7 +291,7 @@ No pasaremos de versión por calendario. Pasaremos cuando la anterior haya super
 
 ---
 
-## 12. Qué NO vamos a hacer al principio
+## 14. Qué NO vamos a hacer al principio
 
 - No instalar decenas de plugins.
 - No crear agentes que todavía no tienen una función definida.
@@ -263,7 +303,7 @@ No pasaremos de versión por calendario. Pasaremos cuando la anterior haya super
 
 ---
 
-## 13. Entregas
+## 15. Entregas
 
 Al finalizar cada tarea, la IA debe presentar:
 
@@ -275,7 +315,23 @@ Al finalizar cada tarea, la IA debe presentar:
 
 ---
 
-## 14. Aprobaciones
+## 16. Verificaciones al iniciar sesión
+
+Ejecutar en este orden antes de cualquier tarea:
+
+1. **Git local:** `git status` sin errores.
+2. **Remoto:** `git remote -v` apunta al repositorio del proyecto.
+3. **Sincronización GitHub:** `git fetch origin` y comparar con `git log HEAD..origin/main --oneline`. Si hay commits remotos sin bajar o locales sin subir, resolver antes de continuar.
+4. **Rama:** Debe ser `main`.
+5. **Plugins y skills:** comprobar que los plugins y skills activos (Ponytail u otros futuros) responden. Cada incorporación nueva se añade a esta lista.
+6. **Chrome:** Extensión de OpenCode activa.
+7. **Leer primero:** `01_ESTADO_ACTUAL.md` y este protocolo.
+
+**Regla:** si GitHub no está sincronizado, se resuelve antes de empezar cualquier tarea.
+
+---
+
+## 17. Aprobaciones
 
 La IA debe detenerse y preguntar cuando:
 

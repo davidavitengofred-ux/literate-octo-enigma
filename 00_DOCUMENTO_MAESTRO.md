@@ -11,24 +11,40 @@ Repositorio: `https://github.com/davidavitengofred-ux/literate-octo-enigma.git` 
 
 Construir un sistema personal de colaboración con IA que sea híbrido, progresivo y multiplataforma, con una arquitectura de 4 capas: Cerebro Coordinador, Equipo de especialistas, Memoria central y Control humano.
 
+## Visión a largo plazo
+
+1. **Web de servicios de reparación** (Morata de Jalón) — proyecto inicial, sencillo.
+2. **Extras progresivos** — tienda online, calendario de citas, etc., cuando el proyecto inicial funcione.
+3. **Proceso de "pegar y cortar"** — reutilizar la web como plantilla para crear webs similares para otros negocios de la zona.
+4. **Monetizar** — cobrar por la creación y mantenimiento de estas webs.
+
+**Regla:** no se añaden extras hasta que la web base esté terminada y funcionando.
+
 ## Alcance
 
-- Protocolo maestro de trabajo con IA (`PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md`).
+- Protocolo maestro de trabajo con IA (`PROTOCOLO_MAESTRO_DE_TRABAJO_IA.md`, v3.0, 16 apartados).
 - Documentación maestra en archivos Markdown.
 - Integración de Ponytail (lazy senior dev, nivel `full`).
 - Herramientas de apoyo: NotebookLM (documental), opencode browse (navegador).
 - Sistema de 5 versiones de construcción progresiva.
+- Sincronización multi-entorno (OpenCode, Pi, DSH).
 
 ## Fuera de alcance (por ahora)
 
-- Desarrollo de software de producción específico.
-- Integración de FreeLLMAPI u otros proxies de LLM.
-- Despliegue en servidores externos.
-- Configuración DNS de `ebrozar.es` (pendiente de definir el proyecto de web).
+- Modelos de IA locales, servidores propios, bases de datos complejas.
+- Plataformas de agentes pesados o automatizaciones permanentes.
+- Sistemas que exijan programación avanzada.
+- Configuración DNS de `ebrozar.es` (pendiente del proyecto web).
+
+## Requisitos del ordenador
+
+**Entorno:** Windows, Intel i5, 8 GB de RAM. El PC es un **centro de gestión documental y ejecución ligera**.
+
+La inteligencia se ejecuta en servicios externos. El PC almacena, organiza y gestiona los documentos.
 
 ## Resultado final verificable
 
-- Protocolo maestro completo con 14 apartados.
+- Protocolo maestro completo con 16 apartados.
 - Archivos `00_` a `05_` creados y sincronizados.
 - Arquitectura de 4 capas documentada.
 - Sistema de 5 versiones definido.
@@ -57,16 +73,30 @@ Construir un sistema personal de colaboración con IA que sea híbrido, progresi
 
 ## Niveles de autonomía
 
-- **Verde:** Investigar, leer, organizar, preparar borradores, detectar inconsistencias, proponer soluciones, preparar informes y pruebas no destructivas.
-- **Ámbar:** Modificar archivos maestros, cambiar decisiones aprobadas, alterar presupuesto, cambiar diseño/arquitectura, instalar herramientas, cambiar de fase.
-- **Rojo:** Contratar servicios/compras, enviar comunicaciones externas, publicar proyectos, eliminar documentación/respaldos, compartir información privada, ejecutar acciones irreversibles.
+| Nivel | Acciones |
+|-------|----------|
+| **Verde** | Leer, investigar, organizar, preparar borradores, detectar inconsistencias, proponer soluciones, preparar informes y pruebas no destructivas. |
+| **Ámbar** | Modificar archivos maestros, cambiar decisiones aprobadas, alterar presupuesto, cambiar diseño/arquitectura, instalar herramientas, cambiar de fase. |
+| **Rojo** | Compras, comunicaciones externas, publicar, eliminar documentación/respaldos, compartir información privada, acciones irreversibles. |
+
+**Regla:** la IA puede preparar una modificación para revisión, pero nunca aprobar sus propios cambios.
+
+## Seguridad y control de documentos
+
+1. Documentos oficiales con versiones recuperables (Git).
+2. Las propuestas de modificación muestran contenido anterior y nuevo.
+3. Los registros de decisiones no se sobrescriben para ocultar errores.
+4. Archivos sensibles no se comparten con plataformas externas sin autorización.
+5. La sincronización con la nube no sustituye a una copia independiente.
 
 ## Herramientas de apoyo
 
 | Herramienta | Función | Rol |
 |-------------|---------|-----|
-| **NotebookLM** | Consultar manuales, estudiar documentación, contrastar fuentes, preparar resúmenes técnicos. | Apoyo documental. |
+| **NotebookLM** | Consultar manuales, contrastar fuentes, preparar resúmenes técnicos. | Apoyo documental. |
 | **opencode browse** | Navegar en Chrome, acceder a web, Google Maps, GitHub. | Navegador. |
+| **Gemini / DeepSeek / GPT / Perplexity** | Chats en navegador: consulta, contraste, brainstorming. | Apoyo externo. |
+| **LLM Studio** | Local: crecimiento de conocimiento con modelos gratuitos. | Apoyo local. |
 
 **Regla:** si una herramienta deja de aportar valor, se elimina sin alterar la arquitectura.
 
@@ -91,6 +121,7 @@ Construir un sistema personal de colaboración con IA que sea híbrido, progresi
 - No utilizar automatizaciones que no entendemos.
 - No depender de una memoria interna de pago.
 - No permitir que una IA modifique el rumbo de un proyecto unilateralmente.
+- No instalar modelos de IA locales, servidores, bases de datos complejas ni plataformas de agentes pesados.
 
 **Regla de incorporación:** plugins y skills solo cuando exista necesidad concreta. Cada incorporación justifica qué problema resuelve, cuánto cuesta y qué alternativa gratuita existe.
 
@@ -108,8 +139,6 @@ Tres entornos de trabajo colaboran:
 
 **Frecuencia de sincronización:** cada 5 días (domingo a jueves) o bajo demanda del usuario.
 
-**Herramientas de apoyo:** Gemini, DeepSeek, GPT (chats en navegador), LLM Studio (local), Perplexity.
-
 **Protocolo completo:** `SINCRONIZACION_MULTI_ENTORNO.md`
 
 **Hallazgos de otros entornos:** `REFERENCIA_SISTEMAS_OTROS_ENTORNOS.md`
@@ -125,5 +154,7 @@ Ya existe un brief completo en `.pi\piwork\pagina web servicios\IDEAS_Y_BRIEF.md
 - **Oportunidad:** Dueño de "Motos Juan" (Calatayud) se jubila; cartera de clientes huérfanos
 - **Estado Pi:** Punto 1 completado (`index.html`, `styles.css`, `README.md`)
 - **Pendientes:** Foto comercio, teléfonos/WhatsApp reales, nombre comercial, calendario citas, dominio `ebrozar.es`
+
+**Evolución prevista:** web sencilla → extras (tienda online, citas) → plantilla reutilizable para otros negocios de la zona → monetización.
 
 **Nota:** Este proyecto se integrará como Proyecto B en `02_PLAN_DE_FASES.md` cuando el usuario lo apruebe.
