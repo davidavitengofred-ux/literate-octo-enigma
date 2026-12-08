@@ -1,35 +1,29 @@
-# Dependencias
-node_modules/
-.pnpm-store/
-
-# Artefactos de build
-dist/
-build/
-out/
-*.tsbuildinfo
-
-# Entornos y secretos locales
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-
-# Sistema y editores
-Thumbs.db
-desktop.ini
+# Sistema
 .DS_Store
-.idea/
-.vscode/*
-!.vscode/settings.json
-
-# Logs y temporales
+Thumbs.db
 *.log
 *.tmp
-tmp/
 
-# Salidas del navegador (Playwright MCP)
-.playwright/
-.chrome-*/
-.chrome-*.html
-.chrome-*.err
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Node
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Archivos de diagnóstico
+*_diagnostico*.png
+*_error*.png
+*_maps.png
+
+# Sincronización: no trackear carpetas de otros entornos
+.opencode/
+.dsh/
+

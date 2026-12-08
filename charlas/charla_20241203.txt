@@ -1,0 +1,28 @@
+CHARLA - SESIÓN INICIAL
+=======================
+Fecha: 2024-12-03
+Usuario: David
+Entorno: C:\Users\David\.pi\piwork
+
+RESUMEN
+-------
+Se configuró el entorno de trabajo base para sesiones con Pi.
+Se creó la carpeta de charlas para guardar todas las conversaciones en .txt.
+
+ACUERDOS TOMADOS
+----------------
+1. Cada sesión se registrará en un archivo charla_YYYYMMDD.txt.
+2. Al iniciar sesión, Pi leerá todos los archivos .txt de esta carpeta.
+3. Se extraerá la idea principal, pendientes y estado del entorno.
+4. Se buscará una skill de memoria persistente para pi.dev.
+
+PENDIENTES
+----------
+- Investigar skills de memoria tipo Hermes para pi.dev.
+- Definir formato de archivos de charla.
+- Probar lectura automática de historial al iniciar sesión.
+
+NOTAS DEL USUARIO
+-----------------
+Quiere que Pi funcione como asesor con memoria consistente, que recuerde
+conversaciones previas, tareas a medias y recordatorios diferidos.

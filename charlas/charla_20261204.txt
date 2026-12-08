@@ -1,0 +1,68 @@
+CHARLA - SESIÓN DE INTEGRACIÓN DE SKILLS
+=========================================
+Fecha: 2026-12-04
+Usuario: David
+Entorno: C:\Users\David\.pi\piwork
+Proyecto: Página web de servicios de reparación (Morata de Jalón)
+
+RESUMEN
+-------
+Se revisaron los plugins disponibles en C:\Users\David\agents\plugins/ y se
+identificaron las skills relevantes para el proyecto de página web de servicios
+de reparación de mini máquinas con motor de gasolina de 2 tiempos.
+
+Se verificó qué skills ya están instaladas en Pi (C:\Users\David\.pi\agent\skills\)
+y cuáles faltan por generar e instalar.
+
+ACUERDOS TOMADOS
+----------------
+1. Cada sesión de Pi debe ejecutar iniciar-sesion-proyecto.sh antes de trabajar.
+2. Las skills relevantes están documentadas en SKILLS_ACTIVAS_PROYECTO.md.
+3. Antes de crear cualquier cosa nueva, buscar primero en agents/plugins/.
+4. Si la skill existe en plugins pero no en Pi, ejecutar:
+   python tools/generate.py --harness pi --all
+   python tools/install_pi.py install
+
+SKILLS REVISADAS Y SUS ESTADOS
+------------------------------
+Instaladas en Pi (listas para usar):
+- brand-landingpage/brand-landingpage
+- ui-design/responsive-design
+- ui-design/visual-design-foundations
+- ui-design/design-system-patterns
+- ui-design/web-component-design
+- ui-design/interaction-design
+- ui-design/accessibility-compliance
+- cicd-automation/github-actions-templates
+- cicd-automation/deployment-pipeline-design
+- cicd-automation/gitlab-ci-patterns
+- cicd-automation/secrets-management
+- content-marketing/social-evidence-research
+- developer-essentials/git-advanced-workflows
+- developer-essentials/code-review-excellence
+- developer-essentials/debugging-strategies
+- developer-essentials/error-handling-patterns
+
+Existen en plugins pero no instaladas en Pi:
+- seo-analysis-monitoring (SEO local)
+- seo-content-creation (copy local)
+- git-pr-workflows (flujos de Git y PR)
+- deployment-strategies (estrategia de despliegue)
+
+ARCHIVOS CREADORES ESTA SESIÓN
+------------------------------
+- C:\Users\David\.pi\piwork\pagina web servicios\SKILLS_ACTIVAS_PROYECTO.md
+- C:\Users\David\.pi\piwork\pagina web servicios\iniciar-sesion-proyecto.sh
+
+PENDIENTES
+----------
+- Ejecutar iniciar-sesion-proyecto.sh al inicio de cada sesión.
+- Fase 1: Definir marca y estructura (brand-landingpage, visual-design-foundations).
+- Fase 2: Desarrollo frontend (responsive-design, web-component-design, interaction-design, accessibility-compliance).
+- Fase 3: Contenido y SEO local (social-evidence-research).
+- Fase 4: CI/CD y despliegue (github-actions-templates, deployment-pipeline-design, secrets-management).
+
+NOTAS DEL USUARIO
+-----------------
+Quiere que Pi funcione como asesor con memoria consistente y que las skills
+estén integradas siempre que inicie sesión, incluso en sesiones nuevas.
