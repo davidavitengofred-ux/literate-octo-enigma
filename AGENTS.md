@@ -37,6 +37,11 @@
 - **Por qué:** DSH resume los cambios de cada turno a partir del árbol de trabajo git. Con el repo aquí, las sesiones de esta carpeta ven exactamente los cambios de la carpeta, sin escanear todo el perfil de usuario.
 - **Antes de esto** la carpeta heredaba un repositorio en `C:\Users\David\.git` (raíz = carpeta personal, sin commits). Ese repo **no se usa** para trabajar aquí: no hagas `git add`/`commit` sobre él y no lo borres sin pedírmelo.
 
+- **Remoto:** `https://github.com/davidavitengofred-ux/dshworkplace.git` (privado). La rama `main`
+  sigue a `origin/main`.
+- **HTTPS:** este equipo necesita `http.sslBackend=openssl` para git por HTTPS (ya configurado en
+  local). Las credenciales salen de `gh`.
+
 ### Reglas git para el agente
 
 1. Trabaja solo dentro de `C:\Users\David\.dsh\dshworkplace`; comprueba con `git rev-parse --show-toplevel` que la raíz es la carpeta de trabajo.
