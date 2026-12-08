@@ -1,6 +1,6 @@
 # Método de trabajo por fases
 
-> **Versión:** 1.5 · **Fecha:** 2026-12-08 · **Titular:** David
+> **Versión:** 1.6 · **Fecha:** 2026-12-08 · **Titular:** David
 > **Ámbito:** todos los proyectos de `C:\Users\David\.dsh\dshworkplace`, con cualquier IA.
 > Este documento es la referencia única. Si otro documento o una herramienta dice algo distinto,
 > manda este.
@@ -197,6 +197,9 @@ Resumen (el detalle y las plantillas están en [`PROTOCOLO_DE_TAREA.md`](PROTOCO
 Toda incidencia se registra con: qué pasó, impacto, causa raíz, solución propuesta, prueba de la
 solución y estado.
 
+Protocolo completo (ocho pasos, tipos de error y regla de la decisión equivocada):
+[`PROTOCOLO_INCIDENCIAS.md`](PROTOCOLO_INCIDENCIAS.md).
+
 **Severidad:**
 
 | Nivel | Definición | Efecto |
@@ -249,6 +252,9 @@ arquitectura.
 
 **Antes de crear un procedimiento nuevo**, comprueba si ya existe en el catálogo de skills o en los
 plugins instalados: si existe, se reutiliza o se adapta en vez de duplicarlo.
+
+Ficha e inventario de herramientas: [`POLITICA_HERRAMIENTAS.md`](POLITICA_HERRAMIENTAS.md).
+Procedimientos en dos niveles: [`SKILLS.md`](SKILLS.md).
 
 ---
 
@@ -344,3 +350,18 @@ mismo sistema y se revisan para que no aparezcan tres verdades distintas.
   coordina y escribe.
 
 Detalle y protocolo: [`SINCRONIZACION_ENTORNOS.md`](SINCRONIZACION_ENTORNOS.md).
+
+---
+
+## 17. Tablero de tareas
+
+El estado de las tareas se sigue en un **panel único** para todos los proyectos:
+[`TAREAS.md`](../TAREAS.md) en la raíz de la carpeta de trabajo.
+
+Estados: `BACKLOG`, `READY`, `IN PROGRESS`, `BLOCKED`, `REVIEW`, `APPROVAL`, `DONE`.
+
+- **DONE** significa que se cumple el criterio de aceptación **con evidencia**, no que la IA haya
+  respondido.
+- `REVIEW` lo mueve el auditor; `APPROVAL`, solo David.
+- Una tarea `IN PROGRESS` por proyecto y como máximo dos secundarias.
+- El plan define las tareas; el tablero dice dónde están.

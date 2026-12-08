@@ -2,6 +2,7 @@
 
 > **Creado:** 2026-12-08 · **Titular:** David
 > El plan dice lo **previsto**. El estado real está en `01_ESTADO_ACTUAL.md`.
+> Las tareas se definen aquí; su estado se sigue en [`../../TAREAS.md`](../../TAREAS.md).
 
 ## 1. Fases
 

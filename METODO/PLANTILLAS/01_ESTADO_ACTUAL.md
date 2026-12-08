@@ -3,6 +3,7 @@
 > **Actualizado:** {{FECHA}} · **Actualizado por:** {{AUTOR}}
 > Este documento dice **lo que está hecho y comprobado**, no lo que estaba previsto.
 > Si discrepa de `02_PLAN_DE_FASES.md`, manda este documento.
+> Tareas y estados: `../../TAREAS.md`.
 
 ## Resumen
 

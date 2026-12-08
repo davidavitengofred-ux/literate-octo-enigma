@@ -85,6 +85,10 @@ aprueba. **El silencio no aprueba** y una propuesta no se implementa.
 Reglas prácticas:
 
 - No marques nada como terminado sin evidencia registrada en `05_REGISTRO_PRUEBAS.md`.
+- El estado de cada tarea vive en [`TAREAS.md`](TAREAS.md); `DONE` exige criterio cumplido y
+  evidencia.
+- Un error sigue [`METODO/PROTOCOLO_INCIDENCIAS.md`](METODO/PROTOCOLO_INCIDENCIAS.md); una decisión
+  equivocada no se reescribe: se marca como sustituida y se propone la corrección.
 - `01_ESTADO_ACTUAL.md` dice lo hecho y comprobado; el plan no es la realidad.
 - No crees proyectos ni rehagas su documentación sin que David lo pida.
 - Cada sesión termina con el **informe de continuidad** de seis preguntas
@@ -99,6 +103,7 @@ Reglas prácticas:
 
 ```
 AGENTS.md                  Este archivo: identidad, entorno y método.
+TAREAS.md                  Tablero común de tareas de todos los proyectos.
 METODO/                    Método, protocolo, plantillas y script de proyecto nuevo.
 PROYECTOS/                 Un proyecto por carpeta, con su documentación maestra.
 ```

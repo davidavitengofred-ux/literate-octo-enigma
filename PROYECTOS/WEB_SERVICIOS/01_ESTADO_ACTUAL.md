@@ -2,6 +2,7 @@
 
 > **Actualizado:** 2026-12-08 · **Actualizado por:** Coordinador (DSH)
 > Este documento dice **lo que está hecho y comprobado**, no lo que estaba previsto.
+> Tareas y estados: [`../../TAREAS.md`](../../TAREAS.md).
 
 ## Resumen
 
