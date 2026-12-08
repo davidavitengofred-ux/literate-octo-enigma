@@ -18,6 +18,7 @@
 | 12 | 2026-12-09 | Commit y push a GitHub | Terminal | `ec6f517` sincronizado | Confirmado |
 | 13 | 2026-12-09 | Investigación 4 repos GitHub (auto-ontology, ponytail, graphify, agentskills) | opencode browse | 4 repos analizados, READMEs leídos, 4 pestañas cerradas | Confirmado |
 | 14 | 2026-12-09 | Integración de brief de Pi como Proyecto B | Lectura + escritura | 3 archivos creados en `PROYECTO_B_WEB_SERVICIOS/`, coherencia verificada | Confirmado |
+| 15 | 2026-12-09 | Lectura de resumen D: y clarificación de rutas | Lectura + escritura | Resumen leído, proyecto Astro confirmado como abandonado, docs actualizados | Confirmado |
 
 ## Cómo registrar una prueba
 

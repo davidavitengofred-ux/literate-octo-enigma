@@ -5,8 +5,18 @@
 Nombre: Web de servicios de reparación de máquinas agrícolas  
 Propietario: davidavitengofred-ux  
 Carpeta: `C:\Users\David\.opencode\opencodeworkplace\PROYECTO_B_WEB_SERVICIOS`  
-Repositorio: `https://github.com/davidavitengofred-ux/literate-octo-enigma.git` (rama `main`)  
-Brief original: `C:\Users\David\.pi\piwork\pagina web servicios\IDEAS_Y_BRIEF.md`
+Repositorio: `https://github.com/davidavitengofred-ux/literate-octo-enigma.git` (rama `main`)
+
+## Fuentes de información
+
+| Fuente | Ruta | Estado |
+|--------|------|--------|
+| **Brief de Pi** | `.pi\piwork\pagina web servicios\IDEAS_Y_BRIEF.md` | Activo, coherente |
+| **Resumen sesión anterior** | `D:\IA\proyectos con IA\ecommerce-kit\resumenes\resumen-pagina-servicios-ebrozar.md` | Abandonado (proyecto Astro ya no existe), pero aporta datos útiles |
+| **Código Pi** | `.pi\piwork\pagina web servicios\proyecto\` | Versión HTML+CSS de Pi |
+| **Código oficial** | `PROYECTO_B_WEB_SERVICIOS/` (aquí) | Por crear |
+
+**Nota:** Pi y OpenCode NO están sincronizados. Cada uno guarda lo suyo en su carpeta. El código oficial vive aquí.
 
 ## Objetivo principal
 
@@ -32,7 +42,7 @@ Crear una web sencilla, rápida y directa para un negocio de reparación de máq
 
 ### Futuro (extras, cuando la web base funcione)
 - Tienda online.
-- SEO local y contenidos (Punto 2).
+- SEO local y contenidos.
 - Plantilla reutilizable para otros negocios de la zona.
 - Monetización.
 
@@ -47,7 +57,7 @@ Crear una web sencilla, rápida y directa para un negocio de reparación de máq
 - Foto del comercio/local del anterior dueño (en el ordenador del usuario).
 - Conocimiento del negocio, precios aproximados y tipos de reparación.
 - Ubicación exacta en Morata de Jalón.
-- Dominio comprado: `ebrozar.es` (DonDominio, DNS pendiente).
+- Dominio comprado: `ebrozar.es` (DonDominio, 5 años, 34,75 €).
 
 ## Datos del negocio
 
@@ -59,6 +69,32 @@ Crear una web sencilla, rápida y directa para un negocio de reparación de máq
 | **Radio de acción** | ~100 km a la redonda |
 | **Distancias** | 20 min de Calatayud, 50 min de Zaragoza |
 | **Oportunidad** | Cartera de "Motos Juan" huérfana (dueño se jubila) |
+| **NO hace** | Motos, venta online, pagos web, carrito |
+| **Venta presencial** | Consumibles (cadena, hilo, filtro, bujía) solo si traen máquina a reparar |
+
+## Presupuesto (del resumen anterior)
+
+| Concepto | Año 1 | Año 2+ |
+|----------|-------|--------|
+| Dominio .es (5 años DonDominio) | 34,75 € | 6,95 €/año |
+| Alojamiento (Netlify/Vercel) | 0 € | 0 € |
+| Correo electrónico (Zoho Mail gratuito) | 0 € | 0 € |
+| Formularios (Formspree gratis) | 0 € | 0 € |
+| **Total** | **~35 €** | **~7 €/año** |
+
+## Legal (del resumen anterior)
+
+- Checkbox "Acepto política de privacidad" obligatorio en formulario.
+- `/politica-privacidad` (RGPD/LOPD-GDD), `/aviso-legal` (LSSI-CE Art. 10), `/cookies` (solo técnicas).
+- Sin Aviso Legal completo (no hay actividad económica online ni anuncios).
+
+## Modelo de negocio
+
+**Lead gen:** web → Tel/WhatsApp/Formulario → traer máquina al taller.
+
+## Nota del propietario
+
+> *"Web que parece taller de verdad, no plantilla. Contacto real primero. Tienda después."*
 
 ## Criterios de éxito
 

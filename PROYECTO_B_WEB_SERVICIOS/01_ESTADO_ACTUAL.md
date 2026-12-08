@@ -2,41 +2,47 @@
 
 ## Fase actual
 
-**FASE_00_DEFINICION** — En curso (integrando brief de Pi)
+**FASE_00_DEFINICION** — En curso
 
-## ¿Qué está terminado?
+## ¿Qué hay?
 
-- Brief completo integrado desde `.pi\piwork\pagina web servicios\IDEAS_Y_BRIEF.md`
-- Estructura base creada en Pi (Punto 1):
-  - `index.html` — Página única con ubicación, servicios, foto, WhatsApp, contacto
-  - `styles.css` — Estilos ligeros sin frameworks
-  - `README.md` — Documentación del proyecto
-  - `fotos/` — Carpeta (vacía, pendiente foto)
-- 7 skills de Pi aplicadas (brand-landingpage, responsive-design, visual-design, interaction-design, accessibility, git-advanced, code-review)
-- Dominio `ebrozar.es` comprado en DonDominio
+| Elemento | Estado |
+|----------|--------|
+| Brief de Pi | ✅ Integrado, coherente |
+| Resumen sesión anterior (D:) | ✅ Leído, datos útiles extraídos (presupuesto, legal, checklist) |
+| Proyecto Astro (D:) | ❌ Abandonado, ya no existe en disco |
+| Código HTML+CSS (Pi) | ✅ Existe en `.pi\piwork\pagina web servicios\proyecto\` |
+| Código oficial (aquí) | ⬜ Por crear |
+| Dominio `ebrozar.es` | ✅ Comprado (DonDominio, 5 años) |
+| Foto comercio | ⬜ Pendiente (en el ordenador del usuario) |
+| Teléfono/WhatsApp reales | ⬜ Pendiente |
+| Nombre comercial | ⬜ Pendiente |
+| Calendario citas | ⬜ Pendiente |
+| DNS DonDominio | ⬜ Pendiente |
 
-## ¿Qué falta?
+## Checklist de despliegue (del resumen anterior)
 
-### Pendientes inmediatos (de Pi)
-1. Añadir foto real del comercio en `fotos/comercio-morata.jpg`
-2. Reemplazar teléfonos y enlace WhatsApp con datos reales
-3. Definir nombre comercial final
-4. Configurar calendario de citas
-5. Conectar dominio comprado (DNS en DonDominio)
+| Orden | Acción | Responsable | Estado |
+|-------|--------|-------------|--------|
+| 1 | Perfil Google Business: "Taller Servicios Forestales Calatayud", zona 100 km, 10+ fotos reales | Tú | ⬜ |
+| 2 | Formspree gratis → crear formulario → copiar ID | Tú | ⬜ |
+| 3 | Editar componente contacto → `action="https://formspree.io/f/TU_ID"` | Tú | ⬜ |
+| 4 | Subir fotos reales a `public/fotos/` + logos marcas | Tú | ⬜ |
+| 5 | Build → Despliegue Netlify/Vercel | Nosotros | ⬜ |
+| 6 | Dar 4 registros DNS exactos (A @, CNAME www, TXT, CAA) | Nosotros | ⬜ |
+| 7 | Poner DNS en DonDominio → `ebrozar.es` → Gestionar DNS | Tú | ⬜ |
+| 8 | Verificar Core Web Vitals + SEO local + formulario | Nosotros | ⬜ |
+| 9 | Enseñar a editar datos sin código | Nosotros | ⬜ |
 
-### Pendientes de fase
-- Cerrar FASE_00 (definición aprobada)
-- Crear FASE_01 a FASE_06
-- Decidir dónde vive el código (¿en Pi, aquí, o ambos?)
-- Decidir dónde se publica (GitHub Pages, otro hosting)
+## Decisiones pendientes
 
-## Ubicación del código actual
-
-`C:\Users\David\.pi\piwork\pagina web servicios\proyecto\`
-
-**Nota:** el código vive en Pi. Este proyecto documenta y coordina. Cuando se decida, se puede migrar o mantener allí.
+1. **¿Dónde vive el código oficial?** → Aquí (`PROYECTO_B_WEB_SERVICIOS/`) — decidido
+2. **¿Dónde se publica?** → Netlify/Vercel (gratis) — propuesto, pendiente aprobación
+3. **¿Nombre comercial final?** → Pendiente
+4. **¿Teléfono y WhatsApp reales?** → Pendiente
+5. **¿Configurar DNS de `ebrozar.es`?** → Pendiente
 
 ## Última actualización
 
 Fecha: 09 dic 2026  
-Estado: Brief integrado. FASE_00 en curso. Falta aprobar definición y decidir ubicación del código.
+Estado: Brief integrado. Resumen anterior leído. Código oficial por crear aquí.

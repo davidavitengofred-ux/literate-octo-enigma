@@ -27,6 +27,8 @@
 | 21 | Crear `SINCRONIZACION_MULTI_ENTORNO.md` y `REFERENCIA_SISTEMAS_OTROS_ENTORNOS.md` | 2026-12-09 | Documentar protocolo de sincronización y hallazgos | Usuario | Aprobado |
 | 22 | Investigar 4 repos GitHub: auto-ontology, ponytail, graphify, agentskills | 2026-12-09 | FASE_01_INVESTIGACION del Proyecto A | Usuario | Aprobado |
 | 23 | Integrar brief de Pi como Proyecto B oficial en `PROYECTO_B_WEB_SERVICIOS/` | 2026-12-09 | Brief coherente con sistema, responde 4 de 5 preguntas pendientes | Usuario | Aprobado |
+| 24 | Código oficial del Proyecto B vive en OpenCode; Pi guarda lo suyo en `.pi\piwork` (sin sincronizar) | 2026-12-09 | Clarificación del usuario: entornos separados, código oficial aquí | Usuario | Aprobado |
+| 25 | Resumen de D: es de sesión abandonada (proyecto Astro ya no existe); datos útiles extraídos | 2026-12-09 | Presupuesto, legal y checklist del resumen se integran como referencia | Usuario | Aprobado |
 
 ## Decisiones pendientes
 
