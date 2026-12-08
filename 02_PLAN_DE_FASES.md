@@ -21,7 +21,7 @@ El proyecto se divide en 7 fases (FASE_00 a FASE_06). No se avanza a la siguient
 | Proyecto | Descripción | Estado |
 |----------|-------------|--------|
 | **Proyecto A** | Construir el sistema personal de colaboración con IA (este). | En curso (V1 completada) |
-| **Proyecto B** | Web de servicios `ebrozar.es`. | Pendiente (falta definición) |
+| **Proyecto B** | Web de servicios `ebrozar.es` — reparación máquinas agrícolas Morata de Jalón. | **Integrado** — FASE_00 en curso (`PROYECTO_B_WEB_SERVICIOS/`) |
 
 **Regla:** Proyecto A debe estar suficientemente terminado y probado antes de convertirse en la herramienta habitual para otros proyectos.
 

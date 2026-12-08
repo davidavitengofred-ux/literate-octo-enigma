@@ -26,6 +26,7 @@
 | 20 | Revisar `.pi\piwork` y `.dsh\dshworkplace` sin modificarlos | 2026-12-09 | Nutrirse de procesos existentes | Usuario | Aprobado |
 | 21 | Crear `SINCRONIZACION_MULTI_ENTORNO.md` y `REFERENCIA_SISTEMAS_OTROS_ENTORNOS.md` | 2026-12-09 | Documentar protocolo de sincronización y hallazgos | Usuario | Aprobado |
 | 22 | Investigar 4 repos GitHub: auto-ontology, ponytail, graphify, agentskills | 2026-12-09 | FASE_01_INVESTIGACION del Proyecto A | Usuario | Aprobado |
+| 23 | Integrar brief de Pi como Proyecto B oficial en `PROYECTO_B_WEB_SERVICIOS/` | 2026-12-09 | Brief coherente con sistema, responde 4 de 5 preguntas pendientes | Usuario | Aprobado |
 
 ## Decisiones pendientes
 

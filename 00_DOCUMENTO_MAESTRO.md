@@ -145,16 +145,16 @@ Tres entornos de trabajo colaboran:
 
 ---
 
-## Proyecto B: Web de servicios (pendiente de definición)
+## Proyecto B: Web de servicios — INTEGRADO ✅
 
-Ya existe un brief completo en `.pi\piwork\pagina web servicios\IDEAS_Y_BRIEF.md`:
+**Carpeta:** `PROYECTO_B_WEB_SERVICIOS/`  
+**Brief original:** `.pi\piwork\pagina web servicios\IDEAS_Y_BRIEF.md` (coherente, sin contradicciones)
 
 - **Negocio:** Reparación de mini máquinas 2 tiempos (motosierras, desbrozadores, motocultores)
 - **Ubicación:** Morata de Jalón (~100 km radio)
 - **Oportunidad:** Dueño de "Motos Juan" (Calatayud) se jubila; cartera de clientes huérfanos
 - **Estado Pi:** Punto 1 completado (`index.html`, `styles.css`, `README.md`)
 - **Pendientes:** Foto comercio, teléfonos/WhatsApp reales, nombre comercial, calendario citas, dominio `ebrozar.es`
+- **Evolución prevista:** web sencilla → extras (tienda online, citas) → plantilla reutilizable → monetización
 
-**Evolución prevista:** web sencilla → extras (tienda online, citas) → plantilla reutilizable para otros negocios de la zona → monetización.
-
-**Nota:** Este proyecto se integrará como Proyecto B en `02_PLAN_DE_FASES.md` cuando el usuario lo apruebe.
+**Archivos creados:** `00_DOCUMENTO_MAESTRO.md`, `01_ESTADO_ACTUAL.md`, `02_PLAN_DE_FASES.md`
