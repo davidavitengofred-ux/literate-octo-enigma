@@ -17,6 +17,7 @@
 | [`SKILLS.md`](SKILLS.md) | Procedimientos en dos niveles: general y por plataforma. |
 | [`POLITICA_HERRAMIENTAS.md`](POLITICA_HERRAMIENTAS.md) | Cuándo incorporar cada herramienta y ficha obligatoria. |
 | [`SEGURIDAD_DOCUMENTOS.md`](SEGURIDAD_DOCUMENTOS.md) | Permisos por acción, versiones, propuestas con antes/después y datos sensibles. |
+| [`CHARLAS.md`](CHARLAS.md) | Lectura semanal de las ideas del proyecto y cómo guardar un prompt como charla. |
 | [`TAREAS.md`](../TAREAS.md) | Tablero común de tareas de todos los proyectos. |
 | `PLANTILLAS/` | Plantillas para crear la documentación de un proyecto. |
 | `NUEVO_PROYECTO.ps1` | Script que crea la estructura y los documentos de un proyecto nuevo a partir de las plantillas. |
@@ -76,5 +77,6 @@ Después:
 | 1.6 | 2026-12-08 | Se añaden el tablero único de tareas, el protocolo de incidencias, las skills en dos niveles y la política de herramientas. |
 | 1.7 | 2026-12-08 | Se añade la seguridad documental y se fija el equipo como centro documental ligero (sin modelos locales al principio). LM Studio queda aparcado. |
 | 1.8 | 2026-12-08 | Se añade la comprobación de arranque del remoto de GitHub y de los plugins y skills acordados. |
+| 1.9 | 2026-12-08 | Se añaden las charlas: lectura semanal de ideas y guardado de prompts como `charla_AAAAMMDD_HHMM.txt`. |
 
 Cualquier cambio en el método se propone como una decisión más y necesita la aprobación de David.

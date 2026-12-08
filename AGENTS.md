@@ -106,6 +106,9 @@ Reglas prácticas:
   los acordados; si falta el remoto o hay commits sin subir, dilo.
 - Sincroniza los tres entornos (DSH, OpenCode y Pi) al menos una vez por ventana **domingo–jueves**, o
   cuando David lo pida; protocolo en [`METODO/SINCRONIZACION_ENTORNOS.md`](METODO/SINCRONIZACION_ENTORNOS.md).
+- Lee las **charlas** de `C:\Users\David\.pi\piwork\charlas` una vez por semana. Si David dice «vamos a
+  charlar» o «un prompt de una charla», guarda su texto literal como `charla_AAAAMMDD_HHMM.txt`
+  ([`METODO/CHARLAS.md`](METODO/CHARLAS.md)).
 - Al cerrar una tarea, actualiza estado y registros, y propón un commit en español.
 
 ## 6. Estructura de la carpeta de trabajo

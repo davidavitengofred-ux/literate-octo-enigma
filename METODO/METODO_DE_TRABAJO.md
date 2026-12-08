@@ -1,6 +1,6 @@
 # Método de trabajo por fases
 
-> **Versión:** 1.8 · **Fecha:** 2026-12-08 · **Titular:** David
+> **Versión:** 1.9 · **Fecha:** 2026-12-08 · **Titular:** David
 > **Ámbito:** todos los proyectos de `C:\Users\David\.dsh\dshworkplace`, con cualquier IA.
 > Este documento es la referencia única. Si otro documento o una herramienta dice algo distinto,
 > manda este.
@@ -366,3 +366,17 @@ Estados: `BACKLOG`, `READY`, `IN PROGRESS`, `BLOCKED`, `REVIEW`, `APPROVAL`, `DO
 - `REVIEW` lo mueve el auditor; `APPROVAL`, solo David.
 - Una tarea `IN PROGRESS` por proyecto y como máximo dos secundarias.
 - El plan define las tareas; el tablero dice dónde están.
+
+---
+
+## 18. Charlas del proyecto
+
+Las ideas de David viven en `C:\Users\David\.pi\piwork\charlas` como archivos `.txt`. Ahí está el
+**porqué y el cómo** del proyecto.
+
+- Se leen **una vez por semana** (junto con la sincronización) y se resumen.
+- Cuando David pide «un prompt de una charla» o «vamos a charlar», el texto se guarda literal en
+  `charla_AAAAMMDD_HHMM.txt`, siempre empezando por `charla`.
+- Una charla no es una decisión: lo que de ella salga se propone y lo aprueba David.
+
+Detalle: [`CHARLAS.md`](CHARLAS.md).
