@@ -25,7 +25,9 @@ $desde = (Get-Date).AddDays(-7)
 if (Test-Path -LiteralPath $marcaPath) {
     try {
         $marca = Get-Content -LiteralPath $marcaPath -Raw | ConvertFrom-Json
-        if ($marca.ultimaLectura) { $desde = [datetime]::Parse($marca.ultimaLectura) }
+        if ($marca.ultimaLectura) {
+            $desde = [datetime]::Parse([string]$marca.ultimaLectura, [System.Globalization.CultureInfo]::InvariantCulture, [System.Globalization.DateTimeStyles]::RoundtripKind)
+        }
     }
     catch { Write-Host "[AVISO] Marca ilegible; se usan 7 días" }
 }

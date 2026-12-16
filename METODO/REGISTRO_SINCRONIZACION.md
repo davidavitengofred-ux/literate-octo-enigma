@@ -3,6 +3,28 @@
 > Append-only. Una entrada por revisión, de la más reciente a la más antigua.
 > Formato y reglas: [`SINCRONIZACION_ENTORNOS.md`](SINCRONIZACION_ENTORNOS.md).
 
+## 2026-12-16 · Revisión semanal (ventana domingo–jueves)
+
+**GitHub**
+- `main` sincronizada con `origin/main`; sin divergencia; árbol limpio.
+
+**Espacios leídos (solo lectura)**
+- OpenCode y Pi: sin archivos nuevos o modificados desde el 2026-12-08 23:13.
+- Charlas: sin charlas nuevas; la última es `charla_20261208_2245.txt` (ya integrada).
+
+**Hallazgos**
+- `[SIN CAMBIOS]` Los tres entornos llevan una semana sin actividad.
+- `[PROPUESTA]` Los `01_ESTADO_ACTUAL.md` de Pi y OpenCode siguen siendo plantillas vacías
+  (`[NOMBRE_PROYECTO]`, fase 0). El estado real está en `PROYECTOS/WEB_SERVICIOS/` (DSH). No se
+  tocan: cada entorno completa los suyos.
+- `[DECISIÓN]` Ninguna pendiente.
+
+**Acciones en DSH**
+- Corregido un formato roto en `01_ESTADO_ACTUAL.md` de `WEB_SERVICIOS`.
+- Corregida la lectura de la marca de fecha del script (`InvariantCulture`).
+
+**No se modificó** ninguna carpeta de OpenCode ni de Pi.
+
 ## 2026-12-08 · Sincronización completa (GitHub + OpenCode + Pi)
 
 **GitHub**

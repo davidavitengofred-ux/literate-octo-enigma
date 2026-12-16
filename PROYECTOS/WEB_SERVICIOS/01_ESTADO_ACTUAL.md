@@ -9,7 +9,8 @@
 | Campo | Valor |
 |---|---|
 | Fase actual | Fase 1 · Investigación y viabilidad (lista para empezar) |
-| Gate pendiente | G1 · Aprobación de viabilidad || Salud del proyecto | En plazo · sin bloqueos críticos |
+| Gate pendiente | G1 · Aprobación de viabilidad |
+| Salud del proyecto | En plazo · sin bloqueos críticos |
 | Última actualización | 2026-12-08 |
 
 ## 1. Hecho y verificado
